@@ -7,6 +7,19 @@
  "icon": "https://odds-drift.com/avatar.png",
  "items": [
   {
+   "id": "https://odds-drift.com/p/2026-11-28-pm",
+   "url": "https://odds-drift.com/p/2026-11-28-pm",
+   "title": "Settled & surprised \u2014 Nov 28, 2026",
+   "content_text": "Settled in the last 24h\nP \u00b7 Will Chiang Wan-an win th\u2026 \u2192 YES \u00b7 was 62\u00a2 ~24h before \u00b7 $2.8M\nP \u00b7 Will Puma Shen win the ne\u2026 \u2192 NO \u00b7 was 39\u00a2 ~24h before \u00b7 $1.7M\nK \u00b7 Will Chiang Wan-an win th\u2026 \u2192 YES \u00b7 was 60\u00a2 ~24h before \u00b7 $1.5M\n#PredictionMarkets #Kalshi #Polymarket",
+   "date_published": "2026-11-28T22:48:04Z",
+   "tags": [
+    "PredictionMarkets",
+    "Kalshi",
+    "Polymarket"
+   ],
+   "image": "https://odds-drift.com/charts/2026-11-28-pm.png"
+  },
+  {
    "id": "https://odds-drift.com/p/2026-11-26-pm",
    "url": "https://odds-drift.com/p/2026-11-26-pm",
    "title": "Settled & surprised \u2014 Nov 26, 2026",
@@ -361,19 +374,6 @@
     "PredictionMarkets"
    ],
    "image": "https://odds-drift.com/charts/2026-10-24-board.png"
-  },
-  {
-   "id": "https://odds-drift.com/p/2026-10-24-am",
-   "url": "https://odds-drift.com/p/2026-10-24-am",
-   "title": "Biggest odds swings \u2014 Oct 24, 2026",
-   "content_text": "Biggest odds swings, last 24h\nP \u00b7 Will Bitcoin reach $82,000\u2026 90\u00a2\u219212\u00a2 (-78) \u00b7 $24k\nK \u00b7 Will Xavier be categorized\u2026 92\u00a2\u21923\u00a2 (-89) \u00b7 $6k\nP \u00b7 Will \"You Can See Everythin\u2026 80\u00a2\u219212\u00a2 (-68) \u00b7 $15k\nK \u00b7 Will Dopamine Chamber by Fo\u2026 24\u00a2\u219297\u00a2 (+73) \u00b7 $6k\n#PredictionMarkets #Kalshi #Polymarket",
-   "date_published": "2026-10-24T16:37:38Z",
-   "tags": [
-    "PredictionMarkets",
-    "Kalshi",
-    "Polymarket"
-   ],
-   "image": "https://odds-drift.com/charts/2026-10-24-am.png"
   }
  ]
 }

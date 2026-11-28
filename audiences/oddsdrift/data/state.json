@@ -28,13 +28,13 @@
     }
   },
   "last_run": {
-    "at": "2026-11-28T20:57:26.696952+00:00",
+    "at": "2026-11-28T22:48:04.679311+00:00",
     "failed_sources": [],
-    "no_post_reason": "no slot due",
-    "open_rows": 152106,
-    "post": null,
-    "settled_rows": 117881,
-    "slot": "snapshot"
+    "no_post_reason": null,
+    "open_rows": 152107,
+    "post": "2026-11-28-pm",
+    "settled_rows": 117749,
+    "slot": "pm"
   },
   "movers_history": [
     {
@@ -4133,18 +4133,14 @@
     }
   },
   "settled_featured": {
-    "kalshi:KXDANCINGWITHTHESTARS-26DEC31-AGLE": "2026-11-25",
-    "kalshi:KXDANCINGWITHTHESTARS-26DEC31-CWOO": "2026-11-25",
-    "kalshi:KXDANCINGWITHTHESTARS-26DEC31-EFRE": "2026-11-25",
-    "kalshi:KXDANCINGWITHTHESTARS-26DEC31-TAT": "2026-11-25",
-    "kalshi:KXEARNINGSMENTIONZM-26NOV23-AICO": "2026-11-24",
     "kalshi:KXHIGHCHI-26NOV25-B41.5": "2026-11-26",
-    "kalshi:KXHIGHTSDF-26NOV23-B52.5": "2026-11-24",
-    "kalshi:KXRAIN-26NOV23-LAX": "2026-11-24",
+    "kalshi:KXTAIPEIMAYOR-26NOV28-CWAN": "2026-11-28",
+    "kalshi:KXTAIPEIMAYOR-26NOV28-SPY": "2026-11-28",
     "polymarket:bitcoin-above-58k-on-november-26-2026": "2026-11-26",
     "polymarket:bitcoin-above-60k-on-november-26-2026": "2026-11-26",
     "polymarket:bitcoin-above-62k-on-november-26-2026": "2026-11-26",
-    "polymarket:will-the-price-of-bitcoin-be-between-58000-60000-on-november-24-2026": "2026-11-24"
+    "polymarket:will-chiang-wan-an-win-the-next-taipei-mayor-election-20260813125857101": "2026-11-28",
+    "polymarket:will-puma-shen-win-the-next-taipei-mayor-election-20260813125857102": "2026-11-28"
   },
   "slots_done": {
     "2026-08-16-am": "2026-08-16T19:49:45.619688+00:00",
@@ -4368,6 +4364,7 @@
     "2026-11-26-am": "2026-11-26T22:22:38.489796+00:00 (skipped)",
     "2026-11-26-pm": "2026-11-26T22:22:38.489796+00:00",
     "2026-11-27-am": "2026-11-27T21:59:28.904097+00:00 (skipped)",
-    "2026-11-28-am": "2026-11-28T20:57:26.696952+00:00 (skipped)"
+    "2026-11-28-am": "2026-11-28T20:57:26.696952+00:00 (skipped)",
+    "2026-11-28-pm": "2026-11-28T22:48:04.679311+00:00"
   }
 }
