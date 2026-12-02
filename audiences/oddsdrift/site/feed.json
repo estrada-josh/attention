@@ -7,6 +7,18 @@
  "icon": "https://odds-drift.com/avatar.png",
  "items": [
   {
+   "id": "https://odds-drift.com/p/2026-12-02-am",
+   "url": "https://odds-drift.com/p/2026-12-02-am",
+   "title": "Biggest odds swings \u2014 Dec 2, 2026",
+   "content_text": "Biggest odds swings, last 24h\nK \u00b7 Will average **gas prices**\u2026 16\u00a2\u219286\u00a2 (+70) \u00b7 $52k\nK \u00b7 Will it rain in Los Angeles\u2026 55\u00a2\u21921\u00a2 (-54) \u00b7 $62k\nK \u00b7 Will Soda point of sale spe\u2026 28\u00a2\u219294\u00a2 (+66) \u00b7 $7k\nK \u00b7 Will BTC trimmed mean be ab\u2026 73\u00a2\u21929\u00a2 (-64) \u00b7 $6k\n#PredictionMarkets #Kalshi",
+   "date_published": "2026-12-02T14:26:45Z",
+   "tags": [
+    "PredictionMarkets",
+    "Kalshi"
+   ],
+   "image": "https://odds-drift.com/charts/2026-12-02-am.png"
+  },
+  {
    "id": "https://odds-drift.com/p/2026-11-28-pm",
    "url": "https://odds-drift.com/p/2026-11-28-pm",
    "title": "Settled & surprised \u2014 Nov 28, 2026",
@@ -362,18 +374,6 @@
     "Kalshi"
    ],
    "image": "https://odds-drift.com/charts/2026-10-25-am.png"
-  },
-  {
-   "id": "https://odds-drift.com/p/2026-10-24-board",
-   "url": "https://odds-drift.com/p/2026-10-24-board",
-   "title": "Midterms 2026 odds board \u2014 Oct 24, 2026",
-   "content_text": "Midterms 2026 odds board \u00b7 9 days to Election Day\nSenate (D): K 64\u00a2 (-4) \u00b7 P 66\u00a2 (-2)\nHouse (D): K 91\u00a2 (+0) \u00b7 P 92\u00a2 (+0)\nTX Sen (D): K 64\u00a2 (-1) \u00b7 P 62\u00a2 (-4)\nMI Sen (D): K 69\u00a2 (+0) \u00b7 P 72\u00a2 (+0)\nOH Sen (D): K 69\u00a2 (+0) \u00b7 P 68\u00a2 (-2)\n#Midterms2026 #PredictionMarkets",
-   "date_published": "2026-10-24T19:29:36Z",
-   "tags": [
-    "Midterms2026",
-    "PredictionMarkets"
-   ],
-   "image": "https://odds-drift.com/charts/2026-10-24-board.png"
   }
  ]
 }
