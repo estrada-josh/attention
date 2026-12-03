@@ -7,6 +7,19 @@
  "icon": "https://odds-drift.com/avatar.png",
  "items": [
   {
+   "id": "https://odds-drift.com/p/2026-12-03-am",
+   "url": "https://odds-drift.com/p/2026-12-03-am",
+   "title": "Biggest odds swings \u2014 Dec 3, 2026",
+   "content_text": "Biggest odds swings, last 24h\nK \u00b7 Bitcoin price on Dec 4, 202\u2026 93\u00a2\u219221\u00a2 (-72) \u00b7 $77k\nP \u00b7 Will the price of Bitcoin b\u2026 94\u00a2\u219228\u00a2 (-66) \u00b7 $77k\nP \u00b7 Will the price of Bitcoin b\u2026 92\u00a2\u219232\u00a2 (-60) \u00b7 $47k\nLargest 24h swing in 30 days: -72\n#PredictionMarkets #Kalshi #Polymarket",
+   "date_published": "2026-12-03T15:53:40Z",
+   "tags": [
+    "PredictionMarkets",
+    "Kalshi",
+    "Polymarket"
+   ],
+   "image": "https://odds-drift.com/charts/2026-12-03-am.png"
+  },
+  {
    "id": "https://odds-drift.com/p/2026-12-02-am",
    "url": "https://odds-drift.com/p/2026-12-02-am",
    "title": "Biggest odds swings \u2014 Dec 2, 2026",
@@ -362,18 +375,6 @@
     "PredictionMarkets"
    ],
    "image": "https://odds-drift.com/charts/2026-10-25-sunday.png"
-  },
-  {
-   "id": "https://odds-drift.com/p/2026-10-25-am",
-   "url": "https://odds-drift.com/p/2026-10-25-am",
-   "title": "Biggest odds swings \u2014 Oct 25, 2026",
-   "content_text": "Biggest odds swings, last 24h\nK \u00b7 What will Donald Trump say during M\u2026 91\u00a2\u21921\u00a2 (-90) \u00b7 $34k\nK \u00b7 Will Trump say \"Ranked Choice / Ran\u2026 11\u00a2\u219299\u00a2 (+88) \u00b7 $12k\nK \u00b7 Will the 30Y U.S. Treasury yield be\u2026 14\u00a2\u219294\u00a2 (+80) \u00b7 $6k\nLargest 24h swing in 30 days: -90\n#PredictionMarkets #Kalshi",
-   "date_published": "2026-10-25T17:04:10Z",
-   "tags": [
-    "PredictionMarkets",
-    "Kalshi"
-   ],
-   "image": "https://odds-drift.com/charts/2026-10-25-am.png"
   }
  ]
 }

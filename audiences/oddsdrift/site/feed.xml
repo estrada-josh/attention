@@ -5,8 +5,35 @@
   <link href="https://odds-drift.com/feed.xml" rel="self"/>
   <link href="https://odds-drift.com/"/>
   <id>https://odds-drift.com/</id>
-  <updated>2026-12-02T14:26:45Z</updated>
+  <updated>2026-12-03T15:53:40Z</updated>
   <author><name>OddsDrift (bot)</name><uri>https://odds-drift.com/</uri></author>
+  <entry>
+    <title>Biggest odds swings — Dec 3, 2026</title>
+    <link href="https://odds-drift.com/p/2026-12-03-am"/>
+    <id>https://odds-drift.com/p/2026-12-03-am</id>
+    <!-- Bridgy Fed reads this feed when it polls. The object type keeps every
+         entry a note, not an article, even though the entry has a title. -->
+    <activity:object-type>http://activitystrea.ms/schema/1.0/note</activity:object-type>
+    <published>2026-12-03T15:53:40Z</published>
+    <updated>2026-12-03T15:53:40Z</updated>
+<category term="PredictionMarkets"/><category term="Kalshi"/><category term="Polymarket"/>    <summary type="text">Biggest odds swings, last 24h
+K · Bitcoin price on Dec 4, 202… 93¢→21¢ (-72) · $77k
+P · Will the price of Bitcoin b… 94¢→28¢ (-66) · $77k
+P · Will the price of Bitcoin b… 92¢→32¢ (-60) · $47k
+Largest 24h swing in 30 days: -72
+#PredictionMarkets #Kalshi #Polymarket</summary>
+    <content type="html">&lt;p&gt;Biggest odds swings, last 24h&lt;br&gt;
+K · Bitcoin price on Dec 4, 202… 93¢→21¢ (-72) · $77k&lt;br&gt;
+P · Will the price of Bitcoin b… 94¢→28¢ (-66) · $77k&lt;br&gt;
+P · Will the price of Bitcoin b… 92¢→32¢ (-60) · $47k&lt;br&gt;
+Largest 24h swing in 30 days: -72&lt;br&gt;
+&lt;a href=&#34;/tag/predictionmarkets&#34;&gt;#PredictionMarkets&lt;/a&gt; &lt;a href=&#34;/tag/kalshi&#34;&gt;#Kalshi&lt;/a&gt; &lt;a href=&#34;/tag/polymarket&#34;&gt;#Polymarket&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&#34;https://odds-drift.com/charts/2026-12-03-am.png&#34; alt=&#34;Biggest odds swings, last 24h
+K · Bitcoin price on Dec 4, 202… 93¢→21¢ (-72) · $77k
+P · Will the price of Bitcoin b… 94¢→28¢ (-66) · $77k
+P · Will the price of Bitcoin b… 92¢→32¢ (-60) · $47k
+Largest 24h swing in 30 days: -72
+#PredictionMarkets #Kalshi #Polymarket&#34;&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Biggest odds swings — Dec 2, 2026</title>
     <link href="https://odds-drift.com/p/2026-12-02-am"/>
@@ -768,32 +795,5 @@ Priced ≤10¢: 26/821 resolved YES
 Weekly Brier: K 0.117 · P 0.112 (running K 0.117 · P 0.092)
 odds-drift.com/calibration
 #PredictionMarkets&#34;&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Biggest odds swings — Oct 25, 2026</title>
-    <link href="https://odds-drift.com/p/2026-10-25-am"/>
-    <id>https://odds-drift.com/p/2026-10-25-am</id>
-    <!-- Bridgy Fed reads this feed when it polls. The object type keeps every
-         entry a note, not an article, even though the entry has a title. -->
-    <activity:object-type>http://activitystrea.ms/schema/1.0/note</activity:object-type>
-    <published>2026-10-25T17:04:10Z</published>
-    <updated>2026-10-25T17:04:10Z</updated>
-<category term="PredictionMarkets"/><category term="Kalshi"/>    <summary type="text">Biggest odds swings, last 24h
-K · What will Donald Trump say during M… 91¢→1¢ (-90) · $34k
-K · Will Trump say &#34;Ranked Choice / Ran… 11¢→99¢ (+88) · $12k
-K · Will the 30Y U.S. Treasury yield be… 14¢→94¢ (+80) · $6k
-Largest 24h swing in 30 days: -90
-#PredictionMarkets #Kalshi</summary>
-    <content type="html">&lt;p&gt;Biggest odds swings, last 24h&lt;br&gt;
-K · What will Donald Trump say during M… 91¢→1¢ (-90) · $34k&lt;br&gt;
-K · Will Trump say &#34;Ranked Choice / Ran… 11¢→99¢ (+88) · $12k&lt;br&gt;
-K · Will the 30Y U.S. Treasury yield be… 14¢→94¢ (+80) · $6k&lt;br&gt;
-Largest 24h swing in 30 days: -90&lt;br&gt;
-&lt;a href=&#34;/tag/predictionmarkets&#34;&gt;#PredictionMarkets&lt;/a&gt; &lt;a href=&#34;/tag/kalshi&#34;&gt;#Kalshi&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&#34;https://odds-drift.com/charts/2026-10-25-am.png&#34; alt=&#34;Biggest odds swings, last 24h
-K · What will Donald Trump say during M… 91¢→1¢ (-90) · $34k
-K · Will Trump say &#34;Ranked Choice / Ran… 11¢→99¢ (+88) · $12k
-K · Will the 30Y U.S. Treasury yield be… 14¢→94¢ (+80) · $6k
-Largest 24h swing in 30 days: -90
-#PredictionMarkets #Kalshi&#34;&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
