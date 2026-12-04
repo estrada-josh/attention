@@ -7,6 +7,19 @@
  "icon": "https://odds-drift.com/avatar.png",
  "items": [
   {
+   "id": "https://odds-drift.com/p/2026-12-04-pm",
+   "url": "https://odds-drift.com/p/2026-12-04-pm",
+   "title": "Settled & surprised \u2014 Dec 4, 2026",
+   "content_text": "Settled in the last 24h\nUPSET \u00b7 P \u00b7 Will Ethereum dip to $1,300 Novem\u2026 \u2192 YES \u00b7 was 4\u00a2 ~24h before \u00b7 $52k\nUPSET \u00b7 P \u00b7 Will Bitcoin dip to $42,000 Novem\u2026 \u2192 YES \u00b7 was 6\u00a2 ~24h before \u00b7 $179k\nUpsets (\u226415\u00a2 or \u226585\u00a2 the day before) in 30 days: 298\n#PredictionMarkets #Kalshi #Polymarket",
+   "date_published": "2026-12-04T23:55:47Z",
+   "tags": [
+    "PredictionMarkets",
+    "Kalshi",
+    "Polymarket"
+   ],
+   "image": "https://odds-drift.com/charts/2026-12-04-pm.png"
+  },
+  {
    "id": "https://odds-drift.com/p/2026-12-03-am",
    "url": "https://odds-drift.com/p/2026-12-03-am",
    "title": "Biggest odds swings \u2014 Dec 3, 2026",
@@ -364,17 +377,6 @@
     "PredictionMarkets"
    ],
    "image": "https://odds-drift.com/charts/2026-10-26-board.png"
-  },
-  {
-   "id": "https://odds-drift.com/p/2026-10-25-sunday",
-   "url": "https://odds-drift.com/p/2026-10-25-sunday",
-   "title": "Calibration scorecard \u2014 week 43, 2026",
-   "content_text": "Calibration scorecard, week 43\nResolved: 1743 K, 405 P\nPriced \u226590\u00a2 the day before: 305/313 resolved YES\nPriced \u226410\u00a2: 26/821 resolved YES\nWeekly Brier: K 0.117 \u00b7 P 0.112 (running K 0.117 \u00b7 P 0.092)\nodds-drift.com/calibration\n#PredictionMarkets",
-   "date_published": "2026-10-25T18:24:30Z",
-   "tags": [
-    "PredictionMarkets"
-   ],
-   "image": "https://odds-drift.com/charts/2026-10-25-sunday.png"
   }
  ]
 }

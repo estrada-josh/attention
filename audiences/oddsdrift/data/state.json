@@ -28,13 +28,13 @@
     }
   },
   "last_run": {
-    "at": "2026-12-04T21:29:53.210186+00:00",
+    "at": "2026-12-04T23:55:47.813110+00:00",
     "failed_sources": [],
-    "no_post_reason": "no slot due",
-    "open_rows": 152083,
-    "post": null,
-    "settled_rows": 121735,
-    "slot": "snapshot"
+    "no_post_reason": null,
+    "open_rows": 152104,
+    "post": "2026-12-04-pm",
+    "settled_rows": 118240,
+    "slot": "pm"
   },
   "movers_history": [
     {
@@ -4214,14 +4214,10 @@
     }
   },
   "settled_featured": {
-    "kalshi:KXHIGHCHI-26NOV25-B41.5": "2026-11-26",
-    "kalshi:KXTAIPEIMAYOR-26NOV28-CWAN": "2026-11-28",
-    "kalshi:KXTAIPEIMAYOR-26NOV28-SPY": "2026-11-28",
-    "polymarket:bitcoin-above-58k-on-november-26-2026": "2026-11-26",
-    "polymarket:bitcoin-above-60k-on-november-26-2026": "2026-11-26",
-    "polymarket:bitcoin-above-62k-on-november-26-2026": "2026-11-26",
-    "polymarket:will-chiang-wan-an-win-the-next-taipei-mayor-election-20260813125857101": "2026-11-28",
-    "polymarket:will-puma-shen-win-the-next-taipei-mayor-election-20260813125857102": "2026-11-28"
+    "kalshi:KXBTCD-26DEC0417-T48999.99": "2026-12-04",
+    "polymarket:will-bitcoin-dip-to-42k-november-30-december-6-2026": "2026-12-04",
+    "polymarket:will-bitcoin-dip-to-44k-november-30-december-6-2026": "2026-12-04",
+    "polymarket:will-ethereum-dip-to-1300-november-30-december-6-2026": "2026-12-04"
   },
   "slots_done": {
     "2026-08-16-am": "2026-08-16T19:49:45.619688+00:00",
@@ -4451,6 +4447,7 @@
     "2026-11-29-sunday": "2026-11-29T21:19:37.099015+00:00 (skipped)",
     "2026-12-02-am": "2026-12-02T14:26:45.155678+00:00",
     "2026-12-03-am": "2026-12-03T15:53:40.355174+00:00",
-    "2026-12-04-am": "2026-12-04T21:29:53.210186+00:00 (skipped)"
+    "2026-12-04-am": "2026-12-04T21:29:53.210186+00:00 (skipped)",
+    "2026-12-04-pm": "2026-12-04T23:55:47.813110+00:00"
   }
 }

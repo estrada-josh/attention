@@ -5,8 +5,32 @@
   <link href="https://odds-drift.com/feed.xml" rel="self"/>
   <link href="https://odds-drift.com/"/>
   <id>https://odds-drift.com/</id>
-  <updated>2026-12-03T15:53:40Z</updated>
+  <updated>2026-12-04T23:55:47Z</updated>
   <author><name>OddsDrift (bot)</name><uri>https://odds-drift.com/</uri></author>
+  <entry>
+    <title>Settled &amp; surprised — Dec 4, 2026</title>
+    <link href="https://odds-drift.com/p/2026-12-04-pm"/>
+    <id>https://odds-drift.com/p/2026-12-04-pm</id>
+    <!-- Bridgy Fed reads this feed when it polls. The object type keeps every
+         entry a note, not an article, even though the entry has a title. -->
+    <activity:object-type>http://activitystrea.ms/schema/1.0/note</activity:object-type>
+    <published>2026-12-04T23:55:47Z</published>
+    <updated>2026-12-04T23:55:47Z</updated>
+<category term="PredictionMarkets"/><category term="Kalshi"/><category term="Polymarket"/>    <summary type="text">Settled in the last 24h
+UPSET · P · Will Ethereum dip to $1,300 Novem… → YES · was 4¢ ~24h before · $52k
+UPSET · P · Will Bitcoin dip to $42,000 Novem… → YES · was 6¢ ~24h before · $179k
+Upsets (≤15¢ or ≥85¢ the day before) in 30 days: 298
+#PredictionMarkets #Kalshi #Polymarket</summary>
+    <content type="html">&lt;p&gt;Settled in the last 24h&lt;br&gt;
+UPSET · P · Will Ethereum dip to $1,300 Novem… → YES · was 4¢ ~24h before · $52k&lt;br&gt;
+UPSET · P · Will Bitcoin dip to $42,000 Novem… → YES · was 6¢ ~24h before · $179k&lt;br&gt;
+Upsets (≤15¢ or ≥85¢ the day before) in 30 days: 298&lt;br&gt;
+&lt;a href=&#34;/tag/predictionmarkets&#34;&gt;#PredictionMarkets&lt;/a&gt; &lt;a href=&#34;/tag/kalshi&#34;&gt;#Kalshi&lt;/a&gt; &lt;a href=&#34;/tag/polymarket&#34;&gt;#Polymarket&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&#34;https://odds-drift.com/charts/2026-12-04-pm.png&#34; alt=&#34;Settled in the last 24h
+UPSET · P · Will Ethereum dip to $1,300 Novem… → YES · was 4¢ ~24h before · $52k
+UPSET · P · Will Bitcoin dip to $42,000 Novem… → YES · was 6¢ ~24h before · $179k
+Upsets (≤15¢ or ≥85¢ the day before) in 30 days: 298
+#PredictionMarkets #Kalshi #Polymarket&#34;&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Biggest odds swings — Dec 3, 2026</title>
     <link href="https://odds-drift.com/p/2026-12-03-am"/>
@@ -765,35 +789,5 @@ TX Sen (D): K 64¢ (+0) · P 64¢ (+0)
 MI Sen (D): K 66¢ (-2) · P 68¢ (-4)
 OH Sen (D): K 68¢ (+0) · P 68¢ (+1)
 #Midterms2026 #PredictionMarkets&#34;&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Calibration scorecard — week 43, 2026</title>
-    <link href="https://odds-drift.com/p/2026-10-25-sunday"/>
-    <id>https://odds-drift.com/p/2026-10-25-sunday</id>
-    <!-- Bridgy Fed reads this feed when it polls. The object type keeps every
-         entry a note, not an article, even though the entry has a title. -->
-    <activity:object-type>http://activitystrea.ms/schema/1.0/note</activity:object-type>
-    <published>2026-10-25T18:24:30Z</published>
-    <updated>2026-10-25T18:24:30Z</updated>
-<category term="PredictionMarkets"/>    <summary type="text">Calibration scorecard, week 43
-Resolved: 1743 K, 405 P
-Priced ≥90¢ the day before: 305/313 resolved YES
-Priced ≤10¢: 26/821 resolved YES
-Weekly Brier: K 0.117 · P 0.112 (running K 0.117 · P 0.092)
-odds-drift.com/calibration
-#PredictionMarkets</summary>
-    <content type="html">&lt;p&gt;Calibration scorecard, week 43&lt;br&gt;
-Resolved: 1743 K, 405 P&lt;br&gt;
-Priced ≥90¢ the day before: 305/313 resolved YES&lt;br&gt;
-Priced ≤10¢: 26/821 resolved YES&lt;br&gt;
-Weekly Brier: K 0.117 · P 0.112 (running K 0.117 · P 0.092)&lt;br&gt;
-&lt;a href=&#34;https://odds-drift.com/calibration&#34;&gt;odds-drift.com/calibration&lt;/a&gt;&lt;br&gt;
-&lt;a href=&#34;/tag/predictionmarkets&#34;&gt;#PredictionMarkets&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&#34;https://odds-drift.com/charts/2026-10-25-sunday.png&#34; alt=&#34;Calibration scorecard, week 43
-Resolved: 1743 K, 405 P
-Priced ≥90¢ the day before: 305/313 resolved YES
-Priced ≤10¢: 26/821 resolved YES
-Weekly Brier: K 0.117 · P 0.112 (running K 0.117 · P 0.092)
-odds-drift.com/calibration
-#PredictionMarkets&#34;&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
