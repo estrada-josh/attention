@@ -28,13 +28,13 @@
     }
   },
   "last_run": {
-    "at": "2026-12-04T23:55:47.813110+00:00",
+    "at": "2026-12-05T03:38:51.834175+00:00",
     "failed_sources": [],
-    "no_post_reason": null,
+    "no_post_reason": "no slot due",
     "open_rows": 152104,
-    "post": "2026-12-04-pm",
-    "settled_rows": 118240,
-    "slot": "pm"
+    "post": null,
+    "settled_rows": 119206,
+    "slot": "snapshot"
   },
   "movers_history": [
     {
