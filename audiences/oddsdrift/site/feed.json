@@ -7,6 +7,19 @@
  "icon": "https://odds-drift.com/avatar.png",
  "items": [
   {
+   "id": "https://odds-drift.com/p/2026-12-05-pm",
+   "url": "https://odds-drift.com/p/2026-12-05-pm",
+   "title": "Settled & surprised \u2014 Dec 5, 2026",
+   "content_text": "Settled in the last 24h\nUPSET \u00b7 K \u00b7 Will Mike Waltz be the next perso\u2026 \u2192 YES \u00b7 was 1\u00a2 ~24h before \u00b7 $22k\nUPSET \u00b7 P \u00b7 Will Mike Waltz be the next to le\u2026 \u2192 YES \u00b7 was 1\u00a2 ~24h before \u00b7 $10k\nUpsets (\u226415\u00a2 or \u226585\u00a2 the day before) in 30 days: 297\n#PredictionMarkets #Kalshi #Polymarket",
+   "date_published": "2026-12-05T23:15:24Z",
+   "tags": [
+    "PredictionMarkets",
+    "Kalshi",
+    "Polymarket"
+   ],
+   "image": "https://odds-drift.com/charts/2026-12-05-pm.png"
+  },
+  {
    "id": "https://odds-drift.com/p/2026-12-04-pm",
    "url": "https://odds-drift.com/p/2026-12-04-pm",
    "title": "Settled & surprised \u2014 Dec 4, 2026",
@@ -365,18 +378,6 @@
     "PredictionMarkets"
    ],
    "image": "https://odds-drift.com/charts/2026-10-27-board.png"
-  },
-  {
-   "id": "https://odds-drift.com/p/2026-10-26-board",
-   "url": "https://odds-drift.com/p/2026-10-26-board",
-   "title": "Midterms 2026 odds board \u2014 Oct 26, 2026",
-   "content_text": "Midterms 2026 odds board \u00b7 7 days to Election Day\nSenate (D): K 64\u00a2 (+1) \u00b7 P 64\u00a2 (-2)\nHouse (D): K 90\u00a2 (+0) \u00b7 P 92\u00a2 (+0)\nTX Sen (D): K 64\u00a2 (+0) \u00b7 P 64\u00a2 (+0)\nMI Sen (D): K 66\u00a2 (-2) \u00b7 P 68\u00a2 (-4)\nOH Sen (D): K 68\u00a2 (+0) \u00b7 P 68\u00a2 (+1)\n#Midterms2026 #PredictionMarkets",
-   "date_published": "2026-10-26T19:21:16Z",
-   "tags": [
-    "Midterms2026",
-    "PredictionMarkets"
-   ],
-   "image": "https://odds-drift.com/charts/2026-10-26-board.png"
   }
  ]
 }
