@@ -109,3 +109,4 @@ date,site_ok,bsky_followers,bsky_posts,gh_stars,gh_watchers,gh_forks,repo_size_k
 2026-12-02,True,5,143,0,0,0,88092,143,newest post 86h old (limit 30h); last run reason: no slot due
 2026-12-03,True,5,145,0,0,0,95545,145,
 2026-12-04,True,5,145,0,0,0,78989,145,newest post 30h old (limit 30h); last run reason: no slot due
+2026-12-05,True,5,146,0,0,0,86448,146,
