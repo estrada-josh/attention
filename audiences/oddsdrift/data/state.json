@@ -4273,6 +4273,37 @@
           "wss://relay.primal.net"
         ]
       }
+    },
+    "2026-12-06-pm": {
+      "bridgy": {
+        "accepted": true,
+        "at": "2026-12-06T22:26:20+00:00",
+        "at_uri": "at://did:plc:xizsq2jlzzz4ubme4vvlt457/app.bsky.feed.post/3n3zugbhkxdd2",
+        "attempts": 1,
+        "body": "Added webmention 848153056869880988 now",
+        "ok": true,
+        "source": "https://odds-drift.com/p/2026-12-06-pm",
+        "status": 202,
+        "verified_at": "2026-12-06T22:26:20+00:00"
+      },
+      "nostr": {
+        "at": "2026-12-06T22:26:21+00:00",
+        "created_at": 1796595753,
+        "error": null,
+        "failed": [
+          {
+            "error": "connection failure: connection failed",
+            "relay": "wss://relay.damus.io"
+          }
+        ],
+        "id": "eb2d37ec22b0d2f5a19df0d2af97d55e4e2c2ac11567c676940d79df14e5858c",
+        "ok": true,
+        "raw": null,
+        "relays_ok": [
+          "wss://nos.lol",
+          "wss://relay.primal.net"
+        ]
+      }
     }
   },
   "settled_featured": {
