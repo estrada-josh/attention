@@ -28,13 +28,13 @@
     }
   },
   "last_run": {
-    "at": "2026-12-06T21:19:24.991845+00:00",
+    "at": "2026-12-06T22:22:33.118854+00:00",
     "failed_sources": [],
-    "no_post_reason": "no slot due",
-    "open_rows": 152104,
-    "post": null,
-    "settled_rows": 106410,
-    "slot": "snapshot"
+    "no_post_reason": null,
+    "open_rows": 152073,
+    "post": "2026-12-06-pm",
+    "settled_rows": 125117,
+    "slot": "pm"
   },
   "movers_history": [
     {
@@ -4279,7 +4279,11 @@
     "kalshi:KXBTCD-26DEC0417-T48999.99": "2026-12-04",
     "kalshi:KXBTCD-26DEC0517-T43749.99": "2026-12-05",
     "kalshi:KXBTCD-26DEC0517-T44249.99": "2026-12-05",
+    "kalshi:KXBTCD-26DEC0617-T46499.99": "2026-12-06",
+    "kalshi:KXBTCD-26DEC0617-T46749.99": "2026-12-06",
+    "kalshi:KXBTCD-26DEC0617-T46999.99": "2026-12-06",
     "kalshi:KXCABOUT-26NOV06-MWAL": "2026-12-05",
+    "kalshi:KXLOWTNYC-26DEC05-B49.5": "2026-12-06",
     "polymarket:will-bitcoin-dip-to-42k-november-30-december-6-2026": "2026-12-04",
     "polymarket:will-bitcoin-dip-to-44k-november-30-december-6-2026": "2026-12-04",
     "polymarket:will-ethereum-dip-to-1300-november-30-december-6-2026": "2026-12-04",
@@ -4518,6 +4522,7 @@
     "2026-12-05-am": "2026-12-05T21:18:38.940082+00:00 (skipped)",
     "2026-12-05-pm": "2026-12-05T23:15:24.433512+00:00",
     "2026-12-06-am": "2026-12-06T21:19:24.991845+00:00 (skipped)",
+    "2026-12-06-pm": "2026-12-06T22:22:33.118854+00:00",
     "2026-12-06-sunday": "2026-12-06T21:19:24.991845+00:00 (skipped)"
   }
 }

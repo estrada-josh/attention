@@ -1,5 +1,20 @@
 [
  {
+  "id": "2026-12-06-pm",
+  "slot": "pm",
+  "shape": "settled",
+  "title": "Settled & surprised \u2014 Dec 6, 2026",
+  "text": "Settled in the last 24h\nUPSET \u00b7 K \u00b7 Will the minimum temperature be 49-50\u00b0 on D\u2026 \u2192 YES \u00b7 was 14\u00a2 ~24h before \u00b7 $12k\nK \u00b7 Bitcoin price on Dec 6, 2026? \u2014 $46,500 or\u2026 \u2192 NO \u00b7 was 9\u00a2 ~24h before \u00b7 $383k\nUpsets (\u226415\u00a2 or \u226585\u00a2 the day before) in 30 days: 291\n#PredictionMarkets #Kalshi",
+  "published_at": "2026-12-06T22:22:33Z",
+  "tags": [
+   "PredictionMarkets",
+   "Kalshi"
+  ],
+  "chart": "/charts/2026-12-06-pm.png",
+  "chart_alt": "Settled in the last 24h\nUPSET \u00b7 K \u00b7 Will the minimum temperature be 49-50\u00b0 on D\u2026 \u2192 YES \u00b7 was 14\u00a2 ~24h before \u00b7 $12k\nK \u00b7 Bitcoin price on Dec 6, 2026? \u2014 $46,500 or\u2026 \u2192 NO \u00b7 was 9\u00a2 ~24h before \u00b7 $383k\nUpsets (\u226415\u00a2 or \u226585\u00a2 the day before) in 30 days: 291\n#PredictionMarkets #Kalshi",
+  "url": "https://odds-drift.com/p/2026-12-06-pm"
+ },
+ {
   "id": "2026-12-05-pm",
   "slot": "pm",
   "shape": "settled",
@@ -746,19 +761,5 @@
   "chart": "/charts/2026-10-12-pm.png",
   "chart_alt": "Settled in the last 24h\nUPSET \u00b7 K \u00b7 Will the VoteHub 2026 generic bal\u2026 \u2192 YES \u00b7 was 5\u00a2 ~24h before \u00b7 $16k\nUPSET \u00b7 K \u00b7 Will the maximum temperature be 7\u2026 \u2192 YES \u00b7 was 15\u00a2 ~24h before \u00b7 $32k\nUpsets (\u226415\u00a2 or \u226585\u00a2 the day before) in 30 days: 239\n#PredictionMarkets #Kalshi #Polymarket",
   "url": "https://odds-drift.com/p/2026-10-12-pm"
- },
- {
-  "id": "2026-10-11-sunday",
-  "slot": "sunday",
-  "shape": "scorecard",
-  "title": "Calibration scorecard \u2014 week 41, 2026",
-  "text": "Calibration scorecard, week 41\nResolved: 1839 K, 387 P\nPriced \u226590\u00a2 the day before: 270/276 resolved YES\nPriced \u226410\u00a2: 27/975 resolved YES\nWeekly Brier: K 0.094 \u00b7 P 0.106 (running K 0.118 \u00b7 P 0.091)\nodds-drift.com/calibration\n#PredictionMarkets",
-  "published_at": "2026-10-11T18:06:26Z",
-  "tags": [
-   "PredictionMarkets"
-  ],
-  "chart": "/charts/2026-10-11-sunday.png",
-  "chart_alt": "Calibration scorecard, week 41\nResolved: 1839 K, 387 P\nPriced \u226590\u00a2 the day before: 270/276 resolved YES\nPriced \u226410\u00a2: 27/975 resolved YES\nWeekly Brier: K 0.094 \u00b7 P 0.106 (running K 0.118 \u00b7 P 0.091)\nodds-drift.com/calibration\n#PredictionMarkets",
-  "url": "https://odds-drift.com/p/2026-10-11-sunday"
  }
 ]
