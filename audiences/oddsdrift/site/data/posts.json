@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-15-am",
+  "slot": "am",
+  "shape": "movers",
+  "title": "Biggest odds swings \u2014 Dec 15, 2026",
+  "text": "Biggest odds swings, last 24h\nP \u00b7 AI lab announces Beal conje\u2026 4\u00a2\u219299\u00a2 (+95) \u00b7 $40k\nK \u00b7 Will Alexandria Ocasio-Cort\u2026 75\u00a2\u21927\u00a2 (-68) \u00b7 $21k\nK \u00b7 Will \"Choosin' Texas\" rank\u2026 67\u00a2\u21922\u00a2 (-65) \u00b7 $12k\nLargest 24h swing in 30 days: +95\n#PredictionMarkets #Kalshi #Polymarket",
+  "published_at": "2026-12-15T13:18:00Z",
+  "tags": [
+   "PredictionMarkets",
+   "Kalshi",
+   "Polymarket"
+  ],
+  "chart": "/charts/2026-12-15-am.png",
+  "chart_alt": "Biggest odds swings, last 24h\nP \u00b7 AI lab announces Beal conje\u2026 4\u00a2\u219299\u00a2 (+95) \u00b7 $40k\nK \u00b7 Will Alexandria Ocasio-Cort\u2026 75\u00a2\u21927\u00a2 (-68) \u00b7 $21k\nK \u00b7 Will \"Choosin' Texas\" rank\u2026 67\u00a2\u21922\u00a2 (-65) \u00b7 $12k\nLargest 24h swing in 30 days: +95\n#PredictionMarkets #Kalshi #Polymarket",
+  "url": "https://odds-drift.com/p/2026-12-15-am"
+ },
+ {
   "id": "2026-12-06-pm",
   "slot": "pm",
   "shape": "settled",
@@ -745,21 +761,5 @@
   "chart": "/charts/2026-10-13-board.png",
   "chart_alt": "Midterms 2026 odds board \u00b7 20 days to Election Day\nSenate (D): K 62\u00a2 (+1) \u00b7 P 64\u00a2 (+0)\nHouse (D): K 90\u00a2 (+0) \u00b7 P 90\u00a2 (+0)\nTX Sen (D): K 64\u00a2 (+0) \u00b7 P 64\u00a2 (+2)\nMI Sen (D): K 68\u00a2 (+0) \u00b7 P 70\u00a2 (+0)\nOH Sen (D): K 60\u00a2 (+0) \u00b7 P 62\u00a2 (+0)\n#Midterms2026 #PredictionMarkets",
   "url": "https://odds-drift.com/p/2026-10-13-board"
- },
- {
-  "id": "2026-10-12-pm",
-  "slot": "pm",
-  "shape": "settled",
-  "title": "Settled & surprised \u2014 Oct 12, 2026",
-  "text": "Settled in the last 24h\nUPSET \u00b7 K \u00b7 Will the VoteHub 2026 generic bal\u2026 \u2192 YES \u00b7 was 5\u00a2 ~24h before \u00b7 $16k\nUPSET \u00b7 K \u00b7 Will the maximum temperature be 7\u2026 \u2192 YES \u00b7 was 15\u00a2 ~24h before \u00b7 $32k\nUpsets (\u226415\u00a2 or \u226585\u00a2 the day before) in 30 days: 239\n#PredictionMarkets #Kalshi #Polymarket",
-  "published_at": "2026-10-12T23:37:38Z",
-  "tags": [
-   "PredictionMarkets",
-   "Kalshi",
-   "Polymarket"
-  ],
-  "chart": "/charts/2026-10-12-pm.png",
-  "chart_alt": "Settled in the last 24h\nUPSET \u00b7 K \u00b7 Will the VoteHub 2026 generic bal\u2026 \u2192 YES \u00b7 was 5\u00a2 ~24h before \u00b7 $16k\nUPSET \u00b7 K \u00b7 Will the maximum temperature be 7\u2026 \u2192 YES \u00b7 was 15\u00a2 ~24h before \u00b7 $32k\nUpsets (\u226415\u00a2 or \u226585\u00a2 the day before) in 30 days: 239\n#PredictionMarkets #Kalshi #Polymarket",
-  "url": "https://odds-drift.com/p/2026-10-12-pm"
  }
 ]
