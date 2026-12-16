@@ -28,13 +28,13 @@
     }
   },
   "last_run": {
-    "at": "2026-12-16T21:46:42.473601+00:00",
+    "at": "2026-12-16T23:26:26.400257+00:00",
     "failed_sources": [],
-    "no_post_reason": "no slot due",
+    "no_post_reason": null,
     "open_rows": 152101,
-    "post": null,
-    "settled_rows": 108967,
-    "slot": "snapshot"
+    "post": "2026-12-16-pm",
+    "settled_rows": 105870,
+    "slot": "pm"
   },
   "movers_history": [
     {
@@ -4342,18 +4342,10 @@
     }
   },
   "settled_featured": {
-    "kalshi:KXBTCD-26DEC0417-T48999.99": "2026-12-04",
-    "kalshi:KXBTCD-26DEC0517-T43749.99": "2026-12-05",
-    "kalshi:KXBTCD-26DEC0517-T44249.99": "2026-12-05",
-    "kalshi:KXBTCD-26DEC0617-T46499.99": "2026-12-06",
-    "kalshi:KXBTCD-26DEC0617-T46749.99": "2026-12-06",
-    "kalshi:KXBTCD-26DEC0617-T46999.99": "2026-12-06",
-    "kalshi:KXCABOUT-26NOV06-MWAL": "2026-12-05",
-    "kalshi:KXLOWTNYC-26DEC05-B49.5": "2026-12-06",
-    "polymarket:will-bitcoin-dip-to-42k-november-30-december-6-2026": "2026-12-04",
-    "polymarket:will-bitcoin-dip-to-44k-november-30-december-6-2026": "2026-12-04",
-    "polymarket:will-ethereum-dip-to-1300-november-30-december-6-2026": "2026-12-04",
-    "polymarket:will-mike-waltz-be-the-next-to-leave-the-trump-cabinet-before-2029": "2026-12-05"
+    "kalshi:KXAAAGASD-26DEC16-3.3800": "2026-12-16",
+    "kalshi:KXRAIN-26DEC15-SDF": "2026-12-16",
+    "kalshi:KXRAIN-26DEC15-SEA": "2026-12-16",
+    "polymarket:ai-industry-downturn-by-december-31-2026-857": "2026-12-16"
   },
   "slots_done": {
     "2026-08-16-am": "2026-08-16T19:49:45.619688+00:00",
@@ -4591,6 +4583,7 @@
     "2026-12-06-pm": "2026-12-06T22:22:33.118854+00:00",
     "2026-12-06-sunday": "2026-12-06T21:19:24.991845+00:00 (skipped)",
     "2026-12-15-am": "2026-12-15T13:18:00.565981+00:00",
-    "2026-12-16-am": "2026-12-16T21:46:42.473601+00:00 (skipped)"
+    "2026-12-16-am": "2026-12-16T21:46:42.473601+00:00 (skipped)",
+    "2026-12-16-pm": "2026-12-16T23:26:26.400257+00:00"
   }
 }
