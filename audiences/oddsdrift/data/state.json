@@ -13,17 +13,17 @@
   },
   "created": "2026-08-16T19:49:45.840184+00:00",
   "healthcheck": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 0,
     "last": {
       "bsky_followers": 5,
-      "bsky_posts": 150,
-      "date": "2026-12-19",
+      "bsky_posts": 151,
+      "date": "2026-12-20",
       "gh_forks": 0,
       "gh_stars": 0,
       "gh_watchers": 0,
-      "posts_total": 150,
-      "problems": "newest post 67h old (limit 30h); last run reason: no slot due; last 3 slots produced no post: 2026-12-17-am; 2026-12-18-am; 2026-12-19-am",
-      "repo_size_kb": 88246,
+      "posts_total": 151,
+      "problems": "",
+      "repo_size_kb": 92447,
       "site_ok": true
     }
   },
