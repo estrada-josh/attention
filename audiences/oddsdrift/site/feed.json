@@ -7,6 +7,17 @@
  "icon": "https://odds-drift.com/avatar.png",
  "items": [
   {
+   "id": "https://odds-drift.com/p/2026-12-20-sunday",
+   "url": "https://odds-drift.com/p/2026-12-20-sunday",
+   "title": "Calibration scorecard \u2014 week 51, 2026",
+   "content_text": "Calibration scorecard, week 51\nResolved: 1167 K, 87 P\nPriced \u226590\u00a2 the day before: 159/162 resolved YES\nPriced \u226410\u00a2: 17/467 resolved YES\nWeekly Brier: K 0.117 \u00b7 P 0.086 (running K 0.116 \u00b7 P 0.106)\nodds-drift.com/calibration\n#PredictionMarkets",
+   "date_published": "2026-12-20T17:48:09Z",
+   "tags": [
+    "PredictionMarkets"
+   ],
+   "image": "https://odds-drift.com/charts/2026-12-20-sunday.png"
+  },
+  {
    "id": "https://odds-drift.com/p/2026-12-16-pm",
    "url": "https://odds-drift.com/p/2026-12-16-pm",
    "title": "Settled & surprised \u2014 Dec 16, 2026",
@@ -368,18 +379,6 @@
     "PredictionMarkets"
    ],
    "image": "https://odds-drift.com/charts/2026-10-31-board.png"
-  },
-  {
-   "id": "https://odds-drift.com/p/2026-10-30-board",
-   "url": "https://odds-drift.com/p/2026-10-30-board",
-   "title": "Midterms 2026 odds board \u2014 Oct 30, 2026",
-   "content_text": "Midterms 2026 odds board \u00b7 3 days to Election Day\nSenate (D): K 71\u00a2 (+3) \u00b7 P 72\u00a2 (+4)\nHouse (D): K 93\u00a2 (+2) \u00b7 P 94\u00a2 (+2)\nTX Sen (D): K 71\u00a2 (+2) \u00b7 P 72\u00a2 (+2)\nMI Sen (D): K 75\u00a2 (+1) \u00b7 P 76\u00a2 (+3)\nOH Sen (D): K 70\u00a2 (+1) \u00b7 P 70\u00a2 (+1)\n#Midterms2026 #PredictionMarkets",
-   "date_published": "2026-10-30T18:38:40Z",
-   "tags": [
-    "Midterms2026",
-    "PredictionMarkets"
-   ],
-   "image": "https://odds-drift.com/charts/2026-10-30-board.png"
   }
  ]
 }

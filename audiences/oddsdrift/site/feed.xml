@@ -5,8 +5,38 @@
   <link href="https://odds-drift.com/feed.xml" rel="self"/>
   <link href="https://odds-drift.com/"/>
   <id>https://odds-drift.com/</id>
-  <updated>2026-12-16T23:26:26Z</updated>
+  <updated>2026-12-20T17:48:09Z</updated>
   <author><name>OddsDrift (bot)</name><uri>https://odds-drift.com/</uri></author>
+  <entry>
+    <title>Calibration scorecard — week 51, 2026</title>
+    <link href="https://odds-drift.com/p/2026-12-20-sunday"/>
+    <id>https://odds-drift.com/p/2026-12-20-sunday</id>
+    <!-- Bridgy Fed reads this feed when it polls. The object type keeps every
+         entry a note, not an article, even though the entry has a title. -->
+    <activity:object-type>http://activitystrea.ms/schema/1.0/note</activity:object-type>
+    <published>2026-12-20T17:48:09Z</published>
+    <updated>2026-12-20T17:48:09Z</updated>
+<category term="PredictionMarkets"/>    <summary type="text">Calibration scorecard, week 51
+Resolved: 1167 K, 87 P
+Priced ≥90¢ the day before: 159/162 resolved YES
+Priced ≤10¢: 17/467 resolved YES
+Weekly Brier: K 0.117 · P 0.086 (running K 0.116 · P 0.106)
+odds-drift.com/calibration
+#PredictionMarkets</summary>
+    <content type="html">&lt;p&gt;Calibration scorecard, week 51&lt;br&gt;
+Resolved: 1167 K, 87 P&lt;br&gt;
+Priced ≥90¢ the day before: 159/162 resolved YES&lt;br&gt;
+Priced ≤10¢: 17/467 resolved YES&lt;br&gt;
+Weekly Brier: K 0.117 · P 0.086 (running K 0.116 · P 0.106)&lt;br&gt;
+&lt;a href=&#34;https://odds-drift.com/calibration&#34;&gt;odds-drift.com/calibration&lt;/a&gt;&lt;br&gt;
+&lt;a href=&#34;/tag/predictionmarkets&#34;&gt;#PredictionMarkets&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&#34;https://odds-drift.com/charts/2026-12-20-sunday.png&#34; alt=&#34;Calibration scorecard, week 51
+Resolved: 1167 K, 87 P
+Priced ≥90¢ the day before: 159/162 resolved YES
+Priced ≤10¢: 17/467 resolved YES
+Weekly Brier: K 0.117 · P 0.086 (running K 0.116 · P 0.106)
+odds-drift.com/calibration
+#PredictionMarkets&#34;&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Settled &amp; surprised — Dec 16, 2026</title>
     <link href="https://odds-drift.com/p/2026-12-16-pm"/>
@@ -737,36 +767,6 @@ House (D): K 94¢ (+1) · P 94¢ (+0)
 TX Sen (D): K 71¢ (+0) · P 72¢ (+0)
 MI Sen (D): K 76¢ (+1) · P 80¢ (+4)
 OH Sen (D): K 71¢ (+1) · P 74¢ (+4)
-#Midterms2026 #PredictionMarkets&#34;&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Midterms 2026 odds board — Oct 30, 2026</title>
-    <link href="https://odds-drift.com/p/2026-10-30-board"/>
-    <id>https://odds-drift.com/p/2026-10-30-board</id>
-    <!-- Bridgy Fed reads this feed when it polls. The object type keeps every
-         entry a note, not an article, even though the entry has a title. -->
-    <activity:object-type>http://activitystrea.ms/schema/1.0/note</activity:object-type>
-    <published>2026-10-30T18:38:40Z</published>
-    <updated>2026-10-30T18:38:40Z</updated>
-<category term="Midterms2026"/><category term="PredictionMarkets"/>    <summary type="text">Midterms 2026 odds board · 3 days to Election Day
-Senate (D): K 71¢ (+3) · P 72¢ (+4)
-House (D): K 93¢ (+2) · P 94¢ (+2)
-TX Sen (D): K 71¢ (+2) · P 72¢ (+2)
-MI Sen (D): K 75¢ (+1) · P 76¢ (+3)
-OH Sen (D): K 70¢ (+1) · P 70¢ (+1)
-#Midterms2026 #PredictionMarkets</summary>
-    <content type="html">&lt;p&gt;Midterms 2026 odds board · 3 days to Election Day&lt;br&gt;
-Senate (D): K 71¢ (+3) · P 72¢ (+4)&lt;br&gt;
-House (D): K 93¢ (+2) · P 94¢ (+2)&lt;br&gt;
-TX Sen (D): K 71¢ (+2) · P 72¢ (+2)&lt;br&gt;
-MI Sen (D): K 75¢ (+1) · P 76¢ (+3)&lt;br&gt;
-OH Sen (D): K 70¢ (+1) · P 70¢ (+1)&lt;br&gt;
-&lt;a href=&#34;/tag/midterms2026&#34;&gt;#Midterms2026&lt;/a&gt; &lt;a href=&#34;/tag/predictionmarkets&#34;&gt;#PredictionMarkets&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&#34;https://odds-drift.com/charts/2026-10-30-board.png&#34; alt=&#34;Midterms 2026 odds board · 3 days to Election Day
-Senate (D): K 71¢ (+3) · P 72¢ (+4)
-House (D): K 93¢ (+2) · P 94¢ (+2)
-TX Sen (D): K 71¢ (+2) · P 72¢ (+2)
-MI Sen (D): K 75¢ (+1) · P 76¢ (+3)
-OH Sen (D): K 70¢ (+1) · P 70¢ (+1)
 #Midterms2026 #PredictionMarkets&#34;&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
