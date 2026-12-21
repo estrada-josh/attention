@@ -31,13 +31,13 @@
 <article class="prose">
 <h1>Calibration</h1>
 <p>For every market that resolved, we look at the YES price 24 hours before settlement (from our own snapshots) and compare it with the outcome. A perfectly calibrated venue resolves YES 70% of the time when priced at 70¢. Brier score: lower is better (0 = perfect, 0.25 = coin flip).</p>
-<p>Resolved markets with a 24h-before price: <b>36816</b> (last 7 days: 1431).</p>
+<p>Resolved markets with a 24h-before price: <b>36857</b> (last 7 days: 1445).</p>
 <h2>Running Brier score by venue</h2>
 <table><tr><th>Venue</th><th>n</th><th>Brier</th></tr>
-<tr><td>kalshi</td><td>29474</td><td>0.116</td></tr><tr><td>polymarket</td><td>7342</td><td>0.107</td></tr></table>
+<tr><td>kalshi</td><td>29510</td><td>0.116</td></tr><tr><td>polymarket</td><td>7347</td><td>0.107</td></tr></table>
 <h2>Reliability table (all time)</h2>
 <table><tr><th>Priced (24h before)</th><th>n</th><th>Resolved YES</th><th>Rate</th></tr>
-<tr><td>0-10¢</td><td>13787</td><td>476</td><td>3%</td></tr><tr><td>10-20¢</td><td>3732</td><td>599</td><td>16%</td></tr><tr><td>20-30¢</td><td>2905</td><td>747</td><td>26%</td></tr><tr><td>30-40¢</td><td>2510</td><td>934</td><td>37%</td></tr><tr><td>40-50¢</td><td>2251</td><td>1017</td><td>45%</td></tr><tr><td>50-60¢</td><td>1929</td><td>1043</td><td>54%</td></tr><tr><td>60-70¢</td><td>1721</td><td>1128</td><td>66%</td></tr><tr><td>70-80¢</td><td>1427</td><td>1018</td><td>71%</td></tr><tr><td>80-90¢</td><td>1624</td><td>1347</td><td>83%</td></tr><tr><td>90-100¢</td><td>4930</td><td>4741</td><td>96%</td></tr></table>
+<tr><td>0-10¢</td><td>13789</td><td>476</td><td>3%</td></tr><tr><td>10-20¢</td><td>3737</td><td>600</td><td>16%</td></tr><tr><td>20-30¢</td><td>2909</td><td>748</td><td>26%</td></tr><tr><td>30-40¢</td><td>2512</td><td>934</td><td>37%</td></tr><tr><td>40-50¢</td><td>2254</td><td>1017</td><td>45%</td></tr><tr><td>50-60¢</td><td>1932</td><td>1044</td><td>54%</td></tr><tr><td>60-70¢</td><td>1723</td><td>1129</td><td>66%</td></tr><tr><td>70-80¢</td><td>1429</td><td>1019</td><td>71%</td></tr><tr><td>80-90¢</td><td>1631</td><td>1354</td><td>83%</td></tr><tr><td>90-100¢</td><td>4941</td><td>4752</td><td>96%</td></tr></table>
 <p>Raw ledger: <a href="/data/resolutions.csv">resolutions.csv</a> (last 90 days, CC BY 4.0).
 The numbers above use the full ledger. Download the full history from the
 <a href="https://github.com/estrada-josh/attention">repo</a>.</p>

@@ -28,13 +28,13 @@
     }
   },
   "last_run": {
-    "at": "2026-12-21T21:41:25.369088+00:00",
+    "at": "2026-12-21T23:35:09.325320+00:00",
     "failed_sources": [],
-    "no_post_reason": "no slot due",
-    "open_rows": 140693,
-    "post": null,
-    "settled_rows": 149331,
-    "slot": "snapshot"
+    "no_post_reason": null,
+    "open_rows": 143298,
+    "post": "2026-12-21-pm",
+    "settled_rows": 141687,
+    "slot": "pm"
   },
   "movers_history": [
     {
@@ -4396,10 +4396,10 @@
     }
   },
   "settled_featured": {
-    "kalshi:KXAAAGASD-26DEC16-3.3800": "2026-12-16",
-    "kalshi:KXRAIN-26DEC15-SDF": "2026-12-16",
-    "kalshi:KXRAIN-26DEC15-SEA": "2026-12-16",
-    "polymarket:ai-industry-downturn-by-december-31-2026-857": "2026-12-16"
+    "kalshi:KXCLAUDE-OPUS56-26DEC22": "2026-12-21",
+    "kalshi:KXINXU-26DEC21H1000-T7344.9999": "2026-12-21",
+    "kalshi:KXRT-AVE-39": "2026-12-21",
+    "kalshi:KXRT-AVE-41": "2026-12-21"
   },
   "slots_done": {
     "2026-08-16-am": "2026-08-16T19:49:45.619688+00:00",
@@ -4644,6 +4644,7 @@
     "2026-12-19-am": "2026-12-19T17:40:01.511806+00:00 (skipped)",
     "2026-12-20-am": "2026-12-20T17:48:09.701352+00:00 (skipped)",
     "2026-12-20-sunday": "2026-12-20T17:48:09.701352+00:00",
-    "2026-12-21-am": "2026-12-21T21:41:25.369088+00:00 (skipped)"
+    "2026-12-21-am": "2026-12-21T21:41:25.369088+00:00 (skipped)",
+    "2026-12-21-pm": "2026-12-21T23:35:09.325320+00:00"
   }
 }
