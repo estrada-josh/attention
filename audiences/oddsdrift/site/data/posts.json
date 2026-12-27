@@ -1,5 +1,19 @@
 [
  {
+  "id": "2026-12-27-sunday",
+  "slot": "sunday",
+  "shape": "scorecard",
+  "title": "Calibration scorecard \u2014 week 52, 2026",
+  "text": "Calibration scorecard, week 52\nResolved: 1236 K, 61 P\nPriced \u226590\u00a2 the day before: 148/151 resolved YES\nPriced \u226410\u00a2: 4/463 resolved YES\nWeekly Brier: K 0.109 \u00b7 P 0.103 (running K 0.116 \u00b7 P 0.106)\nodds-drift.com/calibration\n#PredictionMarkets",
+  "published_at": "2026-12-27T18:29:26Z",
+  "tags": [
+   "PredictionMarkets"
+  ],
+  "chart": "/charts/2026-12-27-sunday.png",
+  "chart_alt": "Calibration scorecard, week 52\nResolved: 1236 K, 61 P\nPriced \u226590\u00a2 the day before: 148/151 resolved YES\nPriced \u226410\u00a2: 4/463 resolved YES\nWeekly Brier: K 0.109 \u00b7 P 0.103 (running K 0.116 \u00b7 P 0.106)\nodds-drift.com/calibration\n#PredictionMarkets",
+  "url": "https://odds-drift.com/p/2026-12-27-sunday"
+ },
+ {
   "id": "2026-12-21-pm",
   "slot": "pm",
   "shape": "settled",
@@ -746,20 +760,5 @@
   "chart": "/charts/2026-10-17-am.png",
   "chart_alt": "Biggest odds swings, last 24h\nK \u00b7 Will the maximum temperatur\u2026 89\u00a2\u21928\u00a2 (-81) \u00b7 $73k\nK \u00b7 Will the President sign mor\u2026 10\u00a2\u219299\u00a2 (+89) \u00b7 $14k\nK \u00b7 Will the maximum temperatur\u2026 19\u00a2\u219295\u00a2 (+76) \u00b7 $16k\nK \u00b7 Will it rain in Lexington o\u2026 28\u00a2\u219299\u00a2 (+71) \u00b7 $27k\n#PredictionMarkets #Kalshi",
   "url": "https://odds-drift.com/p/2026-10-17-am"
- },
- {
-  "id": "2026-10-16-board",
-  "slot": "board",
-  "shape": "watchlist",
-  "title": "Midterms 2026 odds board \u2014 Oct 16, 2026",
-  "text": "Midterms 2026 odds board \u00b7 17 days to Election Day\nSenate (D): K 63\u00a2 (+2) \u00b7 P 64\u00a2 (+0)\nHouse (D): K 90\u00a2 (+0) \u00b7 P 90\u00a2 (+0)\nTX Sen (D): K 62\u00a2 (-1) \u00b7 P 62\u00a2 (+0)\nMI Sen (D): K 69\u00a2 (+1) \u00b7 P 68\u00a2 (-2)\nOH Sen (D): K 63\u00a2 (+4) \u00b7 P 64\u00a2 (+2)\n#Midterms2026 #PredictionMarkets",
-  "published_at": "2026-10-16T17:27:16Z",
-  "tags": [
-   "Midterms2026",
-   "PredictionMarkets"
-  ],
-  "chart": "/charts/2026-10-16-board.png",
-  "chart_alt": "Midterms 2026 odds board \u00b7 17 days to Election Day\nSenate (D): K 63\u00a2 (+2) \u00b7 P 64\u00a2 (+0)\nHouse (D): K 90\u00a2 (+0) \u00b7 P 90\u00a2 (+0)\nTX Sen (D): K 62\u00a2 (-1) \u00b7 P 62\u00a2 (+0)\nMI Sen (D): K 69\u00a2 (+1) \u00b7 P 68\u00a2 (-2)\nOH Sen (D): K 63\u00a2 (+4) \u00b7 P 64\u00a2 (+2)\n#Midterms2026 #PredictionMarkets",
-  "url": "https://odds-drift.com/p/2026-10-16-board"
  }
 ]
