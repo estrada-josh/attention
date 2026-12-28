@@ -7,6 +7,19 @@
  "icon": "https://odds-drift.com/avatar.png",
  "items": [
   {
+   "id": "https://odds-drift.com/p/2026-12-28-pm",
+   "url": "https://odds-drift.com/p/2026-12-28-pm",
+   "title": "Settled & surprised \u2014 Dec 28, 2026",
+   "content_text": "Settled in the last 24h\nUPSET \u00b7 K \u00b7 Will it rain in San Francisco on\u2026 \u2192 YES \u00b7 was 4\u00a2 ~24h before \u00b7 $114k\nUPSET \u00b7 K \u00b7 Will the Nasdaq-100 be above 2778\u2026 \u2192 NO \u00b7 was 87\u00a2 ~24h before \u00b7 $52k\nUpsets (\u226415\u00a2 or \u226585\u00a2 the day before) in 30 days: 167\n#PredictionMarkets #Kalshi #Polymarket",
+   "date_published": "2026-12-28T23:23:59Z",
+   "tags": [
+    "PredictionMarkets",
+    "Kalshi",
+    "Polymarket"
+   ],
+   "image": "https://odds-drift.com/charts/2026-12-28-pm.png"
+  },
+  {
    "id": "https://odds-drift.com/p/2026-12-27-sunday",
    "url": "https://odds-drift.com/p/2026-12-27-sunday",
    "title": "Calibration scorecard \u2014 week 52, 2026",
@@ -366,19 +379,6 @@
     "PredictionMarkets"
    ],
    "image": "https://odds-drift.com/charts/2026-11-03-board.png"
-  },
-  {
-   "id": "https://odds-drift.com/p/2026-11-02-pm",
-   "url": "https://odds-drift.com/p/2026-11-02-pm",
-   "title": "Settled & surprised \u2014 Nov 2, 2026",
-   "content_text": "Settled in the last 24h\nUPSET \u00b7 P \u00b7 US imposes new sanctions on China\u2026 \u2192 YES \u00b7 was 7\u00a2 ~24h before \u00b7 $25k\nUPSET \u00b7 K \u00b7 What will Donald Trump say during\u2026 \u2192 YES \u00b7 was 14\u00a2 ~24h before \u00b7 $13k\nUpsets (\u226415\u00a2 or \u226585\u00a2 the day before) in 30 days: 293\n#PredictionMarkets #Kalshi #Polymarket",
-   "date_published": "2026-11-02T22:20:27Z",
-   "tags": [
-    "PredictionMarkets",
-    "Kalshi",
-    "Polymarket"
-   ],
-   "image": "https://odds-drift.com/charts/2026-11-02-pm.png"
   }
  ]
 }
