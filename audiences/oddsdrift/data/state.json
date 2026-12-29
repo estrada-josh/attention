@@ -28,13 +28,13 @@
     }
   },
   "last_run": {
-    "at": "2026-12-29T20:48:38.604641+00:00",
+    "at": "2026-12-29T22:43:03.470856+00:00",
     "failed_sources": [],
-    "no_post_reason": "no slot due",
-    "open_rows": 151705,
-    "post": null,
-    "settled_rows": 112316,
-    "slot": "snapshot"
+    "no_post_reason": null,
+    "open_rows": 152100,
+    "post": "2026-12-29-pm",
+    "settled_rows": 112784,
+    "slot": "pm"
   },
   "movers_history": [
     {
@@ -4487,6 +4487,10 @@
   "settled_featured": {
     "kalshi:KXNASDAQ100U-26DEC28H1000-T27789.99": "2026-12-28",
     "kalshi:KXRAIN-26DEC27-SFO": "2026-12-28",
+    "kalshi:KXRAIN-26DEC28-LAX": "2026-12-29",
+    "kalshi:KXRAIN-26DEC28-MCI": "2026-12-29",
+    "kalshi:KXRAIN-26DEC28-MIN": "2026-12-29",
+    "kalshi:KXSUEZWEEKLY-26DEC27-T320": "2026-12-29",
     "polymarket:israel-x-iran-ceasefire-continues-through-december-28": "2026-12-28",
     "polymarket:us-strike-on-cuba-by-december-31": "2026-12-28"
   },
@@ -4744,6 +4748,7 @@
     "2026-12-27-sunday": "2026-12-27T18:29:26.358223+00:00",
     "2026-12-28-am": "2026-12-28T23:23:59.695530+00:00 (skipped)",
     "2026-12-28-pm": "2026-12-28T23:23:59.695530+00:00",
-    "2026-12-29-am": "2026-12-29T20:48:38.604641+00:00 (skipped)"
+    "2026-12-29-am": "2026-12-29T20:48:38.604641+00:00 (skipped)",
+    "2026-12-29-pm": "2026-12-29T22:43:03.470856+00:00"
   }
 }

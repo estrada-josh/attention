@@ -5,8 +5,32 @@
   <link href="https://odds-drift.com/feed.xml" rel="self"/>
   <link href="https://odds-drift.com/"/>
   <id>https://odds-drift.com/</id>
-  <updated>2026-12-28T23:23:59Z</updated>
+  <updated>2026-12-29T22:43:03Z</updated>
   <author><name>OddsDrift (bot)</name><uri>https://odds-drift.com/</uri></author>
+  <entry>
+    <title>Settled &amp; surprised — Dec 29, 2026</title>
+    <link href="https://odds-drift.com/p/2026-12-29-pm"/>
+    <id>https://odds-drift.com/p/2026-12-29-pm</id>
+    <!-- Bridgy Fed reads this feed when it polls. The object type keeps every
+         entry a note, not an article, even though the entry has a title. -->
+    <activity:object-type>http://activitystrea.ms/schema/1.0/note</activity:object-type>
+    <published>2026-12-29T22:43:03Z</published>
+    <updated>2026-12-29T22:43:03Z</updated>
+<category term="PredictionMarkets"/><category term="Kalshi"/>    <summary type="text">Settled in the last 24h
+K · Will it rain in Los Angeles on De… → YES · was 84¢ ~24h before · $144k
+K · Will it rain in Kansas City on De… → YES · was 32¢ ~24h before · $50k
+K · Will it rain in Minneapolis on De… → YES · was 55¢ ~24h before · $15k
+#PredictionMarkets #Kalshi</summary>
+    <content type="html">&lt;p&gt;Settled in the last 24h&lt;br&gt;
+K · Will it rain in Los Angeles on De… → YES · was 84¢ ~24h before · $144k&lt;br&gt;
+K · Will it rain in Kansas City on De… → YES · was 32¢ ~24h before · $50k&lt;br&gt;
+K · Will it rain in Minneapolis on De… → YES · was 55¢ ~24h before · $15k&lt;br&gt;
+&lt;a href=&#34;/tag/predictionmarkets&#34;&gt;#PredictionMarkets&lt;/a&gt; &lt;a href=&#34;/tag/kalshi&#34;&gt;#Kalshi&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&#34;https://odds-drift.com/charts/2026-12-29-pm.png&#34; alt=&#34;Settled in the last 24h
+K · Will it rain in Los Angeles on De… → YES · was 84¢ ~24h before · $144k
+K · Will it rain in Kansas City on De… → YES · was 32¢ ~24h before · $50k
+K · Will it rain in Minneapolis on De… → YES · was 55¢ ~24h before · $15k
+#PredictionMarkets #Kalshi&#34;&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Settled &amp; surprised — Dec 28, 2026</title>
     <link href="https://odds-drift.com/p/2026-12-28-pm"/>
@@ -729,38 +753,5 @@ UPSET · P · Will the highest temperature in S… → YES · was 2¢ ~24h befor
 UPSET · P · US-Iran ceasefire continues throu… → NO · was 94¢ ~24h before · $136k
 Upsets (≤15¢ or ≥85¢ the day before) in 30 days: 296
 #PredictionMarkets #Polymarket&#34;&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Midterms 2026 odds board — Nov 3, 2026</title>
-    <link href="https://odds-drift.com/p/2026-11-03-board"/>
-    <id>https://odds-drift.com/p/2026-11-03-board</id>
-    <!-- Bridgy Fed reads this feed when it polls. The object type keeps every
-         entry a note, not an article, even though the entry has a title. -->
-    <activity:object-type>http://activitystrea.ms/schema/1.0/note</activity:object-type>
-    <published>2026-11-03T20:08:16Z</published>
-    <updated>2026-11-03T20:08:16Z</updated>
-<category term="Midterms2026"/><category term="PredictionMarkets"/>    <summary type="text">Midterms 2026 odds board
-Senate (D): K 73¢ (-2) · P 76¢ (-2)
-House (D): K 94¢ (+0) · P 94¢ (-2)
-TX Sen (D): K 74¢ (+1) · P 74¢ (-2)
-MI Sen (D): K 75¢ (-3) · P 76¢ (-2)
-OH Sen (D): K 72¢ (+0) · P 72¢
-GA Sen (D): K 97¢ (+0) · P 97¢ (-1)
-#Midterms2026 #PredictionMarkets</summary>
-    <content type="html">&lt;p&gt;Midterms 2026 odds board&lt;br&gt;
-Senate (D): K 73¢ (-2) · P 76¢ (-2)&lt;br&gt;
-House (D): K 94¢ (+0) · P 94¢ (-2)&lt;br&gt;
-TX Sen (D): K 74¢ (+1) · P 74¢ (-2)&lt;br&gt;
-MI Sen (D): K 75¢ (-3) · P 76¢ (-2)&lt;br&gt;
-OH Sen (D): K 72¢ (+0) · P 72¢&lt;br&gt;
-GA Sen (D): K 97¢ (+0) · P 97¢ (-1)&lt;br&gt;
-&lt;a href=&#34;/tag/midterms2026&#34;&gt;#Midterms2026&lt;/a&gt; &lt;a href=&#34;/tag/predictionmarkets&#34;&gt;#PredictionMarkets&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&#34;https://odds-drift.com/charts/2026-11-03-board.png&#34; alt=&#34;Midterms 2026 odds board
-Senate (D): K 73¢ (-2) · P 76¢ (-2)
-House (D): K 94¢ (+0) · P 94¢ (-2)
-TX Sen (D): K 74¢ (+1) · P 74¢ (-2)
-MI Sen (D): K 75¢ (-3) · P 76¢ (-2)
-OH Sen (D): K 72¢ (+0) · P 72¢
-GA Sen (D): K 97¢ (+0) · P 97¢ (-1)
-#Midterms2026 #PredictionMarkets&#34;&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

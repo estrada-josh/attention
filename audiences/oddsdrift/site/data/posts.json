@@ -1,5 +1,20 @@
 [
  {
+  "id": "2026-12-29-pm",
+  "slot": "pm",
+  "shape": "settled",
+  "title": "Settled & surprised \u2014 Dec 29, 2026",
+  "text": "Settled in the last 24h\nK \u00b7 Will it rain in Los Angeles on De\u2026 \u2192 YES \u00b7 was 84\u00a2 ~24h before \u00b7 $144k\nK \u00b7 Will it rain in Kansas City on De\u2026 \u2192 YES \u00b7 was 32\u00a2 ~24h before \u00b7 $50k\nK \u00b7 Will it rain in Minneapolis on De\u2026 \u2192 YES \u00b7 was 55\u00a2 ~24h before \u00b7 $15k\n#PredictionMarkets #Kalshi",
+  "published_at": "2026-12-29T22:43:03Z",
+  "tags": [
+   "PredictionMarkets",
+   "Kalshi"
+  ],
+  "chart": "/charts/2026-12-29-pm.png",
+  "chart_alt": "Settled in the last 24h\nK \u00b7 Will it rain in Los Angeles on De\u2026 \u2192 YES \u00b7 was 84\u00a2 ~24h before \u00b7 $144k\nK \u00b7 Will it rain in Kansas City on De\u2026 \u2192 YES \u00b7 was 32\u00a2 ~24h before \u00b7 $50k\nK \u00b7 Will it rain in Minneapolis on De\u2026 \u2192 YES \u00b7 was 55\u00a2 ~24h before \u00b7 $15k\n#PredictionMarkets #Kalshi",
+  "url": "https://odds-drift.com/p/2026-12-29-pm"
+ },
+ {
   "id": "2026-12-28-pm",
   "slot": "pm",
   "shape": "settled",
@@ -746,20 +761,5 @@
   "chart": "/charts/2026-10-18-am.png",
   "chart_alt": "Biggest odds swings, last 24h\nK \u00b7 DeepSeek market share this\u2026 20\u00a2\u219296\u00a2 (+76) \u00b7 $25k\nK \u00b7 Will it rain in West Palm B\u2026 95\u00a2\u219245\u00a2 (-50) \u00b7 $42k\nK \u00b7 Anthropic market share this\u2026 55\u00a2\u219299\u00a2 (+44) \u00b7 $29k\nK \u00b7 Will the maximum temperatur\u2026 44\u00a2\u219291\u00a2 (+47) \u00b7 $11k\n#PredictionMarkets #Kalshi",
   "url": "https://odds-drift.com/p/2026-10-18-am"
- },
- {
-  "id": "2026-10-17-board",
-  "slot": "board",
-  "shape": "watchlist",
-  "title": "Midterms 2026 odds board \u2014 Oct 17, 2026",
-  "text": "Midterms 2026 odds board \u00b7 16 days to Election Day\nSenate (D): K 63\u00a2 (+0) \u00b7 P 64\u00a2 (+0)\nHouse (D): K 90\u00a2 (+0) \u00b7 P 90\u00a2 (+0)\nTX Sen (D): K 62\u00a2 (+0) \u00b7 P 62\u00a2 (+0)\nMI Sen (D): K 68\u00a2 (+0) \u00b7 P 68\u00a2 (-2)\nOH Sen (D): K 65\u00a2 (+0) \u00b7 P 66\u00a2 (+1)\n#Midterms2026 #PredictionMarkets",
-  "published_at": "2026-10-17T19:25:23Z",
-  "tags": [
-   "Midterms2026",
-   "PredictionMarkets"
-  ],
-  "chart": "/charts/2026-10-17-board.png",
-  "chart_alt": "Midterms 2026 odds board \u00b7 16 days to Election Day\nSenate (D): K 63\u00a2 (+0) \u00b7 P 64\u00a2 (+0)\nHouse (D): K 90\u00a2 (+0) \u00b7 P 90\u00a2 (+0)\nTX Sen (D): K 62\u00a2 (+0) \u00b7 P 62\u00a2 (+0)\nMI Sen (D): K 68\u00a2 (+0) \u00b7 P 68\u00a2 (-2)\nOH Sen (D): K 65\u00a2 (+0) \u00b7 P 66\u00a2 (+1)\n#Midterms2026 #PredictionMarkets",
-  "url": "https://odds-drift.com/p/2026-10-17-board"
  }
 ]
