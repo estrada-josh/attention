@@ -5,8 +5,32 @@
   <link href="https://odds-drift.com/feed.xml" rel="self"/>
   <link href="https://odds-drift.com/"/>
   <id>https://odds-drift.com/</id>
-  <updated>2026-12-29T22:43:03Z</updated>
+  <updated>2026-12-30T23:33:21Z</updated>
   <author><name>OddsDrift (bot)</name><uri>https://odds-drift.com/</uri></author>
+  <entry>
+    <title>Settled &amp; surprised — Dec 30, 2026</title>
+    <link href="https://odds-drift.com/p/2026-12-30-pm"/>
+    <id>https://odds-drift.com/p/2026-12-30-pm</id>
+    <!-- Bridgy Fed reads this feed when it polls. The object type keeps every
+         entry a note, not an article, even though the entry has a title. -->
+    <activity:object-type>http://activitystrea.ms/schema/1.0/note</activity:object-type>
+    <published>2026-12-30T23:33:21Z</published>
+    <updated>2026-12-30T23:33:21Z</updated>
+<category term="PredictionMarkets"/><category term="Kalshi"/><category term="Polymarket"/>    <summary type="text">Settled in the last 24h
+UPSET · K · Will Trump veto at least 4 bills… → YES · was 5¢ ~24h before · $28k
+P · NATO downs another Russian drone… → YES · was 42¢ ~24h before · $134k
+Upsets (≤15¢ or ≥85¢ the day before) in 30 days: 170
+#PredictionMarkets #Kalshi #Polymarket</summary>
+    <content type="html">&lt;p&gt;Settled in the last 24h&lt;br&gt;
+UPSET · K · Will Trump veto at least 4 bills… → YES · was 5¢ ~24h before · $28k&lt;br&gt;
+P · NATO downs another Russian drone… → YES · was 42¢ ~24h before · $134k&lt;br&gt;
+Upsets (≤15¢ or ≥85¢ the day before) in 30 days: 170&lt;br&gt;
+&lt;a href=&#34;/tag/predictionmarkets&#34;&gt;#PredictionMarkets&lt;/a&gt; &lt;a href=&#34;/tag/kalshi&#34;&gt;#Kalshi&lt;/a&gt; &lt;a href=&#34;/tag/polymarket&#34;&gt;#Polymarket&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&#34;https://odds-drift.com/charts/2026-12-30-pm.png&#34; alt=&#34;Settled in the last 24h
+UPSET · K · Will Trump veto at least 4 bills… → YES · was 5¢ ~24h before · $28k
+P · NATO downs another Russian drone… → YES · was 42¢ ~24h before · $134k
+Upsets (≤15¢ or ≥85¢ the day before) in 30 days: 170
+#PredictionMarkets #Kalshi #Polymarket&#34;&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Settled &amp; surprised — Dec 29, 2026</title>
     <link href="https://odds-drift.com/p/2026-12-29-pm"/>
@@ -727,30 +751,6 @@ Upsets (≤15¢ or ≥85¢ the day before) in 30 days: 296&lt;br&gt;
 &lt;a href=&#34;/tag/predictionmarkets&#34;&gt;#PredictionMarkets&lt;/a&gt; &lt;a href=&#34;/tag/polymarket&#34;&gt;#Polymarket&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&#34;https://odds-drift.com/charts/2026-11-04-pm.png&#34; alt=&#34;Settled in the last 24h
 UPSET · P · Will the price of Bitcoin be abov… → YES · was 8¢ ~24h before · $229k
 UPSET · P · Will the price of Ethereum be abo… → YES · was 9¢ ~24h before · $72k
-Upsets (≤15¢ or ≥85¢ the day before) in 30 days: 296
-#PredictionMarkets #Polymarket&#34;&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Settled &amp; surprised — Nov 3, 2026</title>
-    <link href="https://odds-drift.com/p/2026-11-03-pm"/>
-    <id>https://odds-drift.com/p/2026-11-03-pm</id>
-    <!-- Bridgy Fed reads this feed when it polls. The object type keeps every
-         entry a note, not an article, even though the entry has a title. -->
-    <activity:object-type>http://activitystrea.ms/schema/1.0/note</activity:object-type>
-    <published>2026-11-03T22:18:10Z</published>
-    <updated>2026-11-03T22:18:10Z</updated>
-<category term="PredictionMarkets"/><category term="Polymarket"/>    <summary type="text">Settled in the last 24h
-UPSET · P · Will the highest temperature in S… → YES · was 2¢ ~24h before · $12k
-UPSET · P · US-Iran ceasefire continues throu… → NO · was 94¢ ~24h before · $136k
-Upsets (≤15¢ or ≥85¢ the day before) in 30 days: 296
-#PredictionMarkets #Polymarket</summary>
-    <content type="html">&lt;p&gt;Settled in the last 24h&lt;br&gt;
-UPSET · P · Will the highest temperature in S… → YES · was 2¢ ~24h before · $12k&lt;br&gt;
-UPSET · P · US-Iran ceasefire continues throu… → NO · was 94¢ ~24h before · $136k&lt;br&gt;
-Upsets (≤15¢ or ≥85¢ the day before) in 30 days: 296&lt;br&gt;
-&lt;a href=&#34;/tag/predictionmarkets&#34;&gt;#PredictionMarkets&lt;/a&gt; &lt;a href=&#34;/tag/polymarket&#34;&gt;#Polymarket&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&#34;https://odds-drift.com/charts/2026-11-03-pm.png&#34; alt=&#34;Settled in the last 24h
-UPSET · P · Will the highest temperature in S… → YES · was 2¢ ~24h before · $12k
-UPSET · P · US-Iran ceasefire continues throu… → NO · was 94¢ ~24h before · $136k
 Upsets (≤15¢ or ≥85¢ the day before) in 30 days: 296
 #PredictionMarkets #Polymarket&#34;&gt;&lt;/p&gt;</content>
   </entry>

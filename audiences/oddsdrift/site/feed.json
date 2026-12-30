@@ -7,6 +7,19 @@
  "icon": "https://odds-drift.com/avatar.png",
  "items": [
   {
+   "id": "https://odds-drift.com/p/2026-12-30-pm",
+   "url": "https://odds-drift.com/p/2026-12-30-pm",
+   "title": "Settled & surprised \u2014 Dec 30, 2026",
+   "content_text": "Settled in the last 24h\nUPSET \u00b7 K \u00b7 Will Trump veto at least 4 bills\u2026 \u2192 YES \u00b7 was 5\u00a2 ~24h before \u00b7 $28k\nP \u00b7 NATO downs another Russian drone\u2026 \u2192 YES \u00b7 was 42\u00a2 ~24h before \u00b7 $134k\nUpsets (\u226415\u00a2 or \u226585\u00a2 the day before) in 30 days: 170\n#PredictionMarkets #Kalshi #Polymarket",
+   "date_published": "2026-12-30T23:33:21Z",
+   "tags": [
+    "PredictionMarkets",
+    "Kalshi",
+    "Polymarket"
+   ],
+   "image": "https://odds-drift.com/charts/2026-12-30-pm.png"
+  },
+  {
    "id": "https://odds-drift.com/p/2026-12-29-pm",
    "url": "https://odds-drift.com/p/2026-12-29-pm",
    "title": "Settled & surprised \u2014 Dec 29, 2026",
@@ -367,18 +380,6 @@
     "Polymarket"
    ],
    "image": "https://odds-drift.com/charts/2026-11-04-pm.png"
-  },
-  {
-   "id": "https://odds-drift.com/p/2026-11-03-pm",
-   "url": "https://odds-drift.com/p/2026-11-03-pm",
-   "title": "Settled & surprised \u2014 Nov 3, 2026",
-   "content_text": "Settled in the last 24h\nUPSET \u00b7 P \u00b7 Will the highest temperature in S\u2026 \u2192 YES \u00b7 was 2\u00a2 ~24h before \u00b7 $12k\nUPSET \u00b7 P \u00b7 US-Iran ceasefire continues throu\u2026 \u2192 NO \u00b7 was 94\u00a2 ~24h before \u00b7 $136k\nUpsets (\u226415\u00a2 or \u226585\u00a2 the day before) in 30 days: 296\n#PredictionMarkets #Polymarket",
-   "date_published": "2026-11-03T22:18:10Z",
-   "tags": [
-    "PredictionMarkets",
-    "Polymarket"
-   ],
-   "image": "https://odds-drift.com/charts/2026-11-03-pm.png"
   }
  ]
 }
