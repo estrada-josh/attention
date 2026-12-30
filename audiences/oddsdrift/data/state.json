@@ -4513,6 +4513,33 @@
           "wss://relay.primal.net"
         ]
       }
+    },
+    "2026-12-30-pm": {
+      "bridgy": {
+        "accepted": true,
+        "at": "2026-12-30T23:36:54+00:00",
+        "at_uri": "at://did:plc:xizsq2jlzzz4ubme4vvlt457/app.bsky.feed.post/3n5wdkdcqyss2",
+        "attempts": 1,
+        "body": "Added webmention 3347013071594496426 now",
+        "ok": true,
+        "source": "https://odds-drift.com/p/2026-12-30-pm",
+        "status": 202,
+        "verified_at": "2026-12-30T23:36:54+00:00"
+      },
+      "nostr": {
+        "at": "2026-12-30T23:36:55+00:00",
+        "created_at": 1798673601,
+        "error": null,
+        "failed": [],
+        "id": "d2f431a940d3803908f4c85e8e1d2c19d6d4c03fe9904614fc60b919eb346864",
+        "ok": true,
+        "raw": null,
+        "relays_ok": [
+          "wss://relay.damus.io",
+          "wss://nos.lol",
+          "wss://relay.primal.net"
+        ]
+      }
     }
   },
   "settled_featured": {
