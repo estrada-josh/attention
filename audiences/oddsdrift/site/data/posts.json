@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-31-pm",
+  "slot": "pm",
+  "shape": "settled",
+  "title": "Settled & surprised \u2014 Dec 31, 2026",
+  "text": "Settled in the last 24h\nUPSET \u00b7 P \u00b7 Will the 5-year Treasury yield hi\u2026 \u2192 YES \u00b7 was 4\u00a2 ~24h before \u00b7 $15k\nUPSET \u00b7 K \u00b7 Will the S&P 500 be above 7300 on\u2026 \u2192 NO \u00b7 was 91\u00a2 ~24h before \u00b7 $15k\nUpsets (\u226415\u00a2 or \u226585\u00a2 the day before) in 30 days: 186\n#PredictionMarkets #Kalshi #Polymarket",
+  "published_at": "2026-12-31T22:40:30Z",
+  "tags": [
+   "PredictionMarkets",
+   "Kalshi",
+   "Polymarket"
+  ],
+  "chart": "/charts/2026-12-31-pm.png",
+  "chart_alt": "Settled in the last 24h\nUPSET \u00b7 P \u00b7 Will the 5-year Treasury yield hi\u2026 \u2192 YES \u00b7 was 4\u00a2 ~24h before \u00b7 $15k\nUPSET \u00b7 K \u00b7 Will the S&P 500 be above 7300 on\u2026 \u2192 NO \u00b7 was 91\u00a2 ~24h before \u00b7 $15k\nUpsets (\u226415\u00a2 or \u226585\u00a2 the day before) in 30 days: 186\n#PredictionMarkets #Kalshi #Polymarket",
+  "url": "https://odds-drift.com/p/2026-12-31-pm"
+ },
+ {
   "id": "2026-12-30-pm",
   "slot": "pm",
   "shape": "settled",
@@ -748,19 +764,5 @@
   "chart": "/charts/2026-10-19-board.png",
   "chart_alt": "Midterms 2026 odds board \u00b7 14 days to Election Day\nSenate (D): K 63\u00a2 (+1) \u00b7 P 64\u00a2 (+0)\nHouse (D): K 90\u00a2 (+0) \u00b7 P 92\u00a2 (+2)\nTX Sen (D): K 62\u00a2 (+0) \u00b7 P 62\u00a2 (+0)\nMI Sen (D): K 68\u00a2 (+0) \u00b7 P 70\u00a2 (+0)\nOH Sen (D): K 65\u00a2 (-1) \u00b7 P 64\u00a2 (-4)\n#Midterms2026 #PredictionMarkets",
   "url": "https://odds-drift.com/p/2026-10-19-board"
- },
- {
-  "id": "2026-10-18-sunday",
-  "slot": "sunday",
-  "shape": "scorecard",
-  "title": "Calibration scorecard \u2014 week 42, 2026",
-  "text": "Calibration scorecard, week 42\nResolved: 1752 K, 281 P\nPriced \u226590\u00a2 the day before: 259/267 resolved YES\nPriced \u226410\u00a2: 19/751 resolved YES\nWeekly Brier: K 0.110 \u00b7 P 0.081 (running K 0.117 \u00b7 P 0.090)\nodds-drift.com/calibration\n#PredictionMarkets",
-  "published_at": "2026-10-18T18:06:21Z",
-  "tags": [
-   "PredictionMarkets"
-  ],
-  "chart": "/charts/2026-10-18-sunday.png",
-  "chart_alt": "Calibration scorecard, week 42\nResolved: 1752 K, 281 P\nPriced \u226590\u00a2 the day before: 259/267 resolved YES\nPriced \u226410\u00a2: 19/751 resolved YES\nWeekly Brier: K 0.110 \u00b7 P 0.081 (running K 0.117 \u00b7 P 0.090)\nodds-drift.com/calibration\n#PredictionMarkets",
-  "url": "https://odds-drift.com/p/2026-10-18-sunday"
  }
 ]

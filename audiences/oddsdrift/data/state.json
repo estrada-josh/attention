@@ -28,13 +28,13 @@
     }
   },
   "last_run": {
-    "at": "2026-12-31T20:33:32.497261+00:00",
+    "at": "2026-12-31T22:40:30.476149+00:00",
     "failed_sources": [],
-    "no_post_reason": "no slot due",
-    "open_rows": 152097,
-    "post": null,
-    "settled_rows": 107484,
-    "slot": "snapshot"
+    "no_post_reason": null,
+    "open_rows": 149072,
+    "post": "2026-12-31-pm",
+    "settled_rows": 110794,
+    "slot": "pm"
   },
   "movers_history": [
     {
@@ -4544,17 +4544,17 @@
   },
   "settled_featured": {
     "kalshi:KXGOLDD-26DEC3017-T3526": "2026-12-30",
-    "kalshi:KXNASDAQ100U-26DEC28H1000-T27789.99": "2026-12-28",
-    "kalshi:KXRAIN-26DEC27-SFO": "2026-12-28",
+    "kalshi:KXINXDIRY-26DEC31H1600-T7300": "2026-12-31",
     "kalshi:KXRAIN-26DEC28-LAX": "2026-12-29",
     "kalshi:KXRAIN-26DEC28-MCI": "2026-12-29",
     "kalshi:KXRAIN-26DEC28-MIN": "2026-12-29",
     "kalshi:KXRAIN-26DEC29-PHIL": "2026-12-30",
+    "kalshi:KXRAIN-26DEC30-SEA": "2026-12-31",
     "kalshi:KXSUEZWEEKLY-26DEC27-T320": "2026-12-29",
     "kalshi:KXVETOCOUNT-27JAN-4": "2026-12-30",
-    "polymarket:israel-x-iran-ceasefire-continues-through-december-28": "2026-12-28",
+    "kalshi:KXWTI-26DEC3018-T76.49": "2026-12-31",
     "polymarket:nato-downs-another-russian-drone-by-december-31-20261022": "2026-12-30",
-    "polymarket:us-strike-on-cuba-by-december-31": "2026-12-28"
+    "polymarket:will-the-5-year-treasury-yield-hit-5pt00-before-2027-readd": "2026-12-31"
   },
   "slots_done": {
     "2026-08-16-am": "2026-08-16T19:49:45.619688+00:00",
@@ -4814,6 +4814,7 @@
     "2026-12-29-pm": "2026-12-29T22:43:03.470856+00:00",
     "2026-12-30-am": "2026-12-30T23:33:21.284945+00:00 (skipped)",
     "2026-12-30-pm": "2026-12-30T23:33:21.284945+00:00",
-    "2026-12-31-am": "2026-12-31T20:33:32.497261+00:00 (skipped)"
+    "2026-12-31-am": "2026-12-31T20:33:32.497261+00:00 (skipped)",
+    "2026-12-31-pm": "2026-12-31T22:40:30.476149+00:00"
   }
 }

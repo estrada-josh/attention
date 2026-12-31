@@ -7,6 +7,19 @@
  "icon": "https://odds-drift.com/avatar.png",
  "items": [
   {
+   "id": "https://odds-drift.com/p/2026-12-31-pm",
+   "url": "https://odds-drift.com/p/2026-12-31-pm",
+   "title": "Settled & surprised \u2014 Dec 31, 2026",
+   "content_text": "Settled in the last 24h\nUPSET \u00b7 P \u00b7 Will the 5-year Treasury yield hi\u2026 \u2192 YES \u00b7 was 4\u00a2 ~24h before \u00b7 $15k\nUPSET \u00b7 K \u00b7 Will the S&P 500 be above 7300 on\u2026 \u2192 NO \u00b7 was 91\u00a2 ~24h before \u00b7 $15k\nUpsets (\u226415\u00a2 or \u226585\u00a2 the day before) in 30 days: 186\n#PredictionMarkets #Kalshi #Polymarket",
+   "date_published": "2026-12-31T22:40:30Z",
+   "tags": [
+    "PredictionMarkets",
+    "Kalshi",
+    "Polymarket"
+   ],
+   "image": "https://odds-drift.com/charts/2026-12-31-pm.png"
+  },
+  {
    "id": "https://odds-drift.com/p/2026-12-30-pm",
    "url": "https://odds-drift.com/p/2026-12-30-pm",
    "title": "Settled & surprised \u2014 Dec 30, 2026",
@@ -368,18 +381,6 @@
     "Polymarket"
    ],
    "image": "https://odds-drift.com/charts/2026-11-05-pm.png"
-  },
-  {
-   "id": "https://odds-drift.com/p/2026-11-04-pm",
-   "url": "https://odds-drift.com/p/2026-11-04-pm",
-   "title": "Settled & surprised \u2014 Nov 4, 2026",
-   "content_text": "Settled in the last 24h\nUPSET \u00b7 P \u00b7 Will the price of Bitcoin be abov\u2026 \u2192 YES \u00b7 was 8\u00a2 ~24h before \u00b7 $229k\nUPSET \u00b7 P \u00b7 Will the price of Ethereum be abo\u2026 \u2192 YES \u00b7 was 9\u00a2 ~24h before \u00b7 $72k\nUpsets (\u226415\u00a2 or \u226585\u00a2 the day before) in 30 days: 296\n#PredictionMarkets #Polymarket",
-   "date_published": "2026-11-04T22:38:04Z",
-   "tags": [
-    "PredictionMarkets",
-    "Polymarket"
-   ],
-   "image": "https://odds-drift.com/charts/2026-11-04-pm.png"
   }
  ]
 }
