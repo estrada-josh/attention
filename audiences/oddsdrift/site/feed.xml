@@ -5,8 +5,32 @@
   <link href="https://odds-drift.com/feed.xml" rel="self"/>
   <link href="https://odds-drift.com/"/>
   <id>https://odds-drift.com/</id>
-  <updated>2026-12-31T22:40:30Z</updated>
+  <updated>2027-01-01T22:45:37Z</updated>
   <author><name>OddsDrift (bot)</name><uri>https://odds-drift.com/</uri></author>
+  <entry>
+    <title>Settled &amp; surprised — Jan 1, 2027</title>
+    <link href="https://odds-drift.com/p/2027-01-01-pm"/>
+    <id>https://odds-drift.com/p/2027-01-01-pm</id>
+    <!-- Bridgy Fed reads this feed when it polls. The object type keeps every
+         entry a note, not an article, even though the entry has a title. -->
+    <activity:object-type>http://activitystrea.ms/schema/1.0/note</activity:object-type>
+    <published>2027-01-01T22:45:37Z</published>
+    <updated>2027-01-01T22:45:37Z</updated>
+<category term="PredictionMarkets"/><category term="Kalshi"/>    <summary type="text">Settled in the last 24h
+UPSET · K · HYPE price on Jan 1, 2027? — $70.… → YES · was 2¢ ~24h before · $13k
+UPSET · K · Will it rain in Salt Lake City on… → NO · was 91¢ ~24h before · $96k
+Upsets (≤15¢ or ≥85¢ the day before) in 30 days: 188
+#PredictionMarkets #Kalshi</summary>
+    <content type="html">&lt;p&gt;Settled in the last 24h&lt;br&gt;
+UPSET · K · HYPE price on Jan 1, 2027? — $70.… → YES · was 2¢ ~24h before · $13k&lt;br&gt;
+UPSET · K · Will it rain in Salt Lake City on… → NO · was 91¢ ~24h before · $96k&lt;br&gt;
+Upsets (≤15¢ or ≥85¢ the day before) in 30 days: 188&lt;br&gt;
+&lt;a href=&#34;/tag/predictionmarkets&#34;&gt;#PredictionMarkets&lt;/a&gt; &lt;a href=&#34;/tag/kalshi&#34;&gt;#Kalshi&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&#34;https://odds-drift.com/charts/2027-01-01-pm.png&#34; alt=&#34;Settled in the last 24h
+UPSET · K · HYPE price on Jan 1, 2027? — $70.… → YES · was 2¢ ~24h before · $13k
+UPSET · K · Will it rain in Salt Lake City on… → NO · was 91¢ ~24h before · $96k
+Upsets (≤15¢ or ≥85¢ the day before) in 30 days: 188
+#PredictionMarkets #Kalshi&#34;&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Settled &amp; surprised — Dec 31, 2026</title>
     <link href="https://odds-drift.com/p/2026-12-31-pm"/>
@@ -729,29 +753,5 @@ Priced ≤10¢: 21/1118 resolved YES
 Weekly Brier: K 0.088 · P 0.094 (running K 0.115 · P 0.097)
 odds-drift.com/calibration
 #PredictionMarkets&#34;&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Settled &amp; surprised — Nov 5, 2026</title>
-    <link href="https://odds-drift.com/p/2026-11-05-pm"/>
-    <id>https://odds-drift.com/p/2026-11-05-pm</id>
-    <!-- Bridgy Fed reads this feed when it polls. The object type keeps every
-         entry a note, not an article, even though the entry has a title. -->
-    <activity:object-type>http://activitystrea.ms/schema/1.0/note</activity:object-type>
-    <published>2026-11-05T22:40:55Z</published>
-    <updated>2026-11-05T22:40:55Z</updated>
-<category term="PredictionMarkets"/><category term="Polymarket"/>    <summary type="text">Settled in the last 24h
-UPSET · P · Will the price of Ethereum be abo… → NO · was 99¢ ~24h before · $59k
-UPSET · P · Will the price of Bitcoin be betw… → YES · was 6¢ ~24h before · $25k
-Upsets (≤15¢ or ≥85¢ the day before) in 30 days: 297
-#PredictionMarkets #Polymarket</summary>
-    <content type="html">&lt;p&gt;Settled in the last 24h&lt;br&gt;
-UPSET · P · Will the price of Ethereum be abo… → NO · was 99¢ ~24h before · $59k&lt;br&gt;
-UPSET · P · Will the price of Bitcoin be betw… → YES · was 6¢ ~24h before · $25k&lt;br&gt;
-Upsets (≤15¢ or ≥85¢ the day before) in 30 days: 297&lt;br&gt;
-&lt;a href=&#34;/tag/predictionmarkets&#34;&gt;#PredictionMarkets&lt;/a&gt; &lt;a href=&#34;/tag/polymarket&#34;&gt;#Polymarket&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;img src=&#34;https://odds-drift.com/charts/2026-11-05-pm.png&#34; alt=&#34;Settled in the last 24h
-UPSET · P · Will the price of Ethereum be abo… → NO · was 99¢ ~24h before · $59k
-UPSET · P · Will the price of Bitcoin be betw… → YES · was 6¢ ~24h before · $25k
-Upsets (≤15¢ or ≥85¢ the day before) in 30 days: 297
-#PredictionMarkets #Polymarket&#34;&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
