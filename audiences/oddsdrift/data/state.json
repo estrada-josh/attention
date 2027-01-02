@@ -16,14 +16,14 @@
     "consecutive_failures": 0,
     "last": {
       "bsky_followers": 5,
-      "bsky_posts": 157,
-      "date": "2027-01-01",
+      "bsky_posts": 158,
+      "date": "2027-01-02",
       "gh_forks": 0,
       "gh_stars": 0,
       "gh_watchers": 0,
-      "posts_total": 157,
+      "posts_total": 158,
       "problems": "",
-      "repo_size_kb": 109341,
+      "repo_size_kb": 118443,
       "site_ok": true
     }
   },
